@@ -1,0 +1,1413 @@
+id,location,state,category,description,people_affected,urgency
+1,Nicobars,Andaman & Nicobar Islands,health,Moderate growth challenges observed,21.6,medium
+2,Nicobars,Andaman & Nicobar Islands,health,Moderate risk of child undernutrition,24.6,medium
+3,North & Middle Andaman ,Andaman & Nicobar Islands,health,Moderate growth challenges observed,27.0,medium
+4,North & Middle Andaman ,Andaman & Nicobar Islands,health,Severe child undernutrition detected,42.8,high
+5,South Andaman ,Andaman & Nicobar Islands,health,Moderate growth challenges observed,21.1,medium
+6,South Andaman ,Andaman & Nicobar Islands,health,Mild undernutrition concerns,17.4,low
+7,Srikakulam ,Andhra Pradesh,health,Minor growth concerns in children,19.7,low
+8,Srikakulam ,Andhra Pradesh,health,Moderate risk of child undernutrition,21.4,medium
+9,Vizianagaram ,Andhra Pradesh,health,Moderate growth challenges observed,36.4,medium
+10,Vizianagaram ,Andhra Pradesh,health,Moderate risk of child undernutrition,32.2,medium
+11,Visakhapatnam ,Andhra Pradesh,health,Moderate growth challenges observed,31.0,medium
+12,Visakhapatnam ,Andhra Pradesh,health,Moderate risk of child undernutrition,33.5,medium
+13,East Godavari ,Andhra Pradesh,health,Moderate growth challenges observed,23.1,medium
+14,East Godavari ,Andhra Pradesh,health,Moderate risk of child undernutrition,22.4,medium
+15,West Godavari ,Andhra Pradesh,health,Moderate growth challenges observed,31.4,medium
+16,West Godavari ,Andhra Pradesh,health,Moderate risk of child undernutrition,22.5,medium
+17,Krishna ,Andhra Pradesh,health,Moderate growth challenges observed,29.8,medium
+18,Krishna ,Andhra Pradesh,health,Moderate risk of child undernutrition,21.1,medium
+19,Guntur ,Andhra Pradesh,health,Moderate growth challenges observed,23.8,medium
+20,Guntur ,Andhra Pradesh,health,Moderate risk of child undernutrition,26.9,medium
+21,Prakasam ,Andhra Pradesh,health,Moderate growth challenges observed,22.6,medium
+22,Prakasam ,Andhra Pradesh,health,Moderate risk of child undernutrition,24.7,medium
+23,Sri Potti Sriramulu Nello ,Andhra Pradesh,health,Moderate growth challenges observed,29.2,medium
+24,Sri Potti Sriramulu Nello ,Andhra Pradesh,health,Moderate risk of child undernutrition,27.8,medium
+25,Y.S.R. ,Andhra Pradesh,health,Moderate growth challenges observed,34.4,medium
+26,Y.S.R. ,Andhra Pradesh,health,Moderate risk of child undernutrition,26.7,medium
+27,Kurnool ,Andhra Pradesh,health,Severe growth impairment in children,50.5,high
+28,Kurnool ,Andhra Pradesh,health,Severe child undernutrition detected,46.3,high
+29,Anantapur ,Andhra Pradesh,health,Moderate growth challenges observed,36.0,medium
+30,Anantapur ,Andhra Pradesh,health,Severe child undernutrition detected,40.6,high
+31,Chittoor ,Andhra Pradesh,health,Moderate growth challenges observed,27.1,medium
+32,Chittoor ,Andhra Pradesh,health,Moderate risk of child undernutrition,27.9,medium
+33,Tawang ,Arunachal Pradesh,health,Moderate growth challenges observed,30.4,medium
+34,Tawang ,Arunachal Pradesh,health,Mild undernutrition concerns,9.0,low
+35,West Kameng ,Arunachal Pradesh,health,Moderate growth challenges observed,24.2,medium
+36,West Kameng ,Arunachal Pradesh,health,Mild undernutrition concerns,13.4,low
+37,East Kameng ,Arunachal Pradesh,health,Moderate growth challenges observed,35.7,medium
+38,East Kameng ,Arunachal Pradesh,health,Mild undernutrition concerns,14.2,low
+39,Papum Pare ,Arunachal Pradesh,health,Moderate growth challenges observed,29.7,medium
+40,Papum Pare ,Arunachal Pradesh,health,Mild undernutrition concerns,15.6,low
+41,Upper Subansiri ,Arunachal Pradesh,health,Moderate growth challenges observed,36.8,medium
+42,Upper Subansiri ,Arunachal Pradesh,health,Mild undernutrition concerns,19.2,low
+43,Upper Siang ,Arunachal Pradesh,health,Moderate growth challenges observed,30.4,medium
+44,Upper Siang ,Arunachal Pradesh,health,Mild undernutrition concerns,12.0,low
+45,Changlang ,Arunachal Pradesh,health,Moderate growth challenges observed,26.3,medium
+46,Changlang ,Arunachal Pradesh,health,Moderate risk of child undernutrition,25.0,medium
+47,Lower Subansiri ,Arunachal Pradesh,health,Moderate growth challenges observed,30.7,medium
+48,Lower Subansiri ,Arunachal Pradesh,health,Mild undernutrition concerns,8.1,low
+49,Dibang Valley ,Arunachal Pradesh,health,Minor growth concerns in children,16.9,low
+50,Dibang Valley ,Arunachal Pradesh,health,Mild undernutrition concerns,16.0,low
+51,Lower Dibang Valley ,Arunachal Pradesh,health,Minor growth concerns in children,14.3,low
+52,Lower Dibang Valley ,Arunachal Pradesh,health,Mild undernutrition concerns,9.7,low
+53,Anjaw ,Arunachal Pradesh,health,Moderate growth challenges observed,23.6,medium
+54,Anjaw ,Arunachal Pradesh,health,Mild undernutrition concerns,16.0,low
+55,East Siang ,Arunachal Pradesh,health,Moderate growth challenges observed,24.6,medium
+56,East Siang ,Arunachal Pradesh,health,Mild undernutrition concerns,10.3,low
+57,Kra Daadi ,Arunachal Pradesh,health,Moderate growth challenges observed,28.8,medium
+58,Kra Daadi ,Arunachal Pradesh,health,Mild undernutrition concerns,14.5,low
+59,Kurung Kumey ,Arunachal Pradesh,health,Moderate growth challenges observed,29.2,medium
+60,Kurung Kumey ,Arunachal Pradesh,health,Mild undernutrition concerns,13.9,low
+61,Lohit ,Arunachal Pradesh,health,Moderate growth challenges observed,24.5,medium
+62,Lohit ,Arunachal Pradesh,health,Mild undernutrition concerns,12.9,low
+63,Longding ,Arunachal Pradesh,health,Minor growth concerns in children,15.8,low
+64,Longding ,Arunachal Pradesh,health,Mild undernutrition concerns,13.8,low
+65,Namsai ,Arunachal Pradesh,health,Moderate growth challenges observed,28.7,medium
+66,Namsai ,Arunachal Pradesh,health,Mild undernutrition concerns,17.7,low
+67,Siang ,Arunachal Pradesh,health,Moderate growth challenges observed,21.3,medium
+68,Siang ,Arunachal Pradesh,health,Mild undernutrition concerns,8.8,low
+69,Tirap ,Arunachal Pradesh,health,Moderate growth challenges observed,38.6,medium
+70,Tirap ,Arunachal Pradesh,health,Mild undernutrition concerns,16.0,low
+71,West Siang ,Arunachal Pradesh,health,Moderate growth challenges observed,24.5,medium
+72,West Siang ,Arunachal Pradesh,health,Mild undernutrition concerns,16.2,low
+73,Kokrajhar ,Assam,health,Moderate growth challenges observed,34.6,medium
+74,Kokrajhar ,Assam,health,Moderate risk of child undernutrition,35.2,medium
+75,Goalpara ,Assam,health,Moderate growth challenges observed,38.9,medium
+76,Goalpara ,Assam,health,Moderate risk of child undernutrition,35.4,medium
+77,Barpeta ,Assam,health,Moderate growth challenges observed,29.8,medium
+78,Barpeta ,Assam,health,Moderate risk of child undernutrition,26.2,medium
+79,Morigaon ,Assam,health,Severe growth impairment in children,43.2,high
+80,Morigaon ,Assam,health,Moderate risk of child undernutrition,30.5,medium
+81,Lakhimpur ,Assam,health,Moderate growth challenges observed,38.5,medium
+82,Lakhimpur ,Assam,health,Moderate risk of child undernutrition,34.4,medium
+83,Dhemaji ,Assam,health,Moderate growth challenges observed,37.2,medium
+84,Dhemaji ,Assam,health,Moderate risk of child undernutrition,25.7,medium
+85,Tinsukia ,Assam,health,Moderate growth challenges observed,32.8,medium
+86,Tinsukia ,Assam,health,Moderate risk of child undernutrition,32.2,medium
+87,Dibrugarh ,Assam,health,Moderate growth challenges observed,27.3,medium
+88,Dibrugarh ,Assam,health,Moderate risk of child undernutrition,32.0,medium
+89,Golaghat ,Assam,health,Moderate growth challenges observed,26.3,medium
+90,Golaghat ,Assam,health,Moderate risk of child undernutrition,25.5,medium
+91,Dima Hasao ,Assam,health,Moderate growth challenges observed,30.6,medium
+92,Dima Hasao ,Assam,health,Moderate risk of child undernutrition,21.7,medium
+93,Cachar ,Assam,health,Moderate growth challenges observed,28.7,medium
+94,Cachar ,Assam,health,Moderate risk of child undernutrition,38.2,medium
+95,Karimganj ,Assam,health,Moderate growth challenges observed,29.1,medium
+96,Karimganj ,Assam,health,Severe child undernutrition detected,52.9,high
+97,Hailakandi ,Assam,health,Severe growth impairment in children,42.9,high
+98,Hailakandi ,Assam,health,Severe child undernutrition detected,42.4,high
+99,Bongaigaon ,Assam,health,Severe growth impairment in children,46.2,high
+100,Bongaigaon ,Assam,health,Moderate risk of child undernutrition,35.3,medium
+101,Chirang ,Assam,health,Severe growth impairment in children,42.7,high
+102,Chirang ,Assam,health,Moderate risk of child undernutrition,39.7,medium
+103,Kamrup ,Assam,health,Moderate growth challenges observed,22.6,medium
+104,Kamrup ,Assam,health,Mild undernutrition concerns,19.7,low
+105,Kamrup Metropolitan ,Assam,health,Moderate growth challenges observed,25.4,medium
+106,Kamrup Metropolitan ,Assam,health,Moderate risk of child undernutrition,25.0,medium
+107,Nalbari ,Assam,health,Moderate growth challenges observed,27.5,medium
+108,Nalbari ,Assam,health,Moderate risk of child undernutrition,26.7,medium
+109,Baksa ,Assam,health,Severe growth impairment in children,41.2,high
+110,Baksa ,Assam,health,Moderate risk of child undernutrition,34.0,medium
+111,Darrang ,Assam,health,Severe growth impairment in children,42.0,high
+112,Darrang ,Assam,health,Moderate risk of child undernutrition,33.1,medium
+113,Udalguri ,Assam,health,Moderate growth challenges observed,33.8,medium
+114,Udalguri ,Assam,health,Moderate risk of child undernutrition,32.5,medium
+115,Biswanath ,Assam,health,Severe growth impairment in children,42.7,high
+116,Biswanath ,Assam,health,Severe child undernutrition detected,41.0,high
+117,Charaideo ,Assam,health,Moderate growth challenges observed,39.0,medium
+118,Charaideo ,Assam,health,Moderate risk of child undernutrition,34.8,medium
+119,Dhubri ,Assam,health,Severe growth impairment in children,48.5,high
+120,Dhubri ,Assam,health,Moderate risk of child undernutrition,37.8,medium
+121,Hojai ,Assam,health,Moderate growth challenges observed,39.3,medium
+122,Hojai ,Assam,health,Moderate risk of child undernutrition,28.4,medium
+123,Jorhat ,Assam,health,Moderate growth challenges observed,38.7,medium
+124,Jorhat ,Assam,health,Moderate risk of child undernutrition,33.2,medium
+125,Karbi Anglong ,Assam,health,Moderate growth challenges observed,31.6,medium
+126,Karbi Anglong ,Assam,health,Moderate risk of child undernutrition,28.2,medium
+127,Majuli ,Assam,health,Moderate growth challenges observed,35.4,medium
+128,Majuli ,Assam,health,Moderate risk of child undernutrition,22.2,medium
+129,Nagaon ,Assam,health,Moderate growth challenges observed,38.9,medium
+130,Nagaon ,Assam,health,Moderate risk of child undernutrition,32.4,medium
+131,Sivasagar ,Assam,health,Moderate growth challenges observed,26.1,medium
+132,Sivasagar ,Assam,health,Moderate risk of child undernutrition,25.9,medium
+133,Sonitpur ,Assam,health,Moderate growth challenges observed,36.7,medium
+134,Sonitpur ,Assam,health,Moderate risk of child undernutrition,21.9,medium
+135,South Salmara Mancachar ,Assam,health,Moderate growth challenges observed,38.9,medium
+136,South Salmara Mancachar ,Assam,health,Moderate risk of child undernutrition,27.9,medium
+137,West Karbi Anglong ,Assam,health,Severe growth impairment in children,40.9,high
+138,West Karbi Anglong ,Assam,health,Moderate risk of child undernutrition,31.1,medium
+139,Pashchim Champaran ,Bihar,health,Severe growth impairment in children,43.5,high
+140,Pashchim Champaran ,Bihar,health,Moderate risk of child undernutrition,30.3,medium
+141,Purba Champaran ,Bihar,health,Severe growth impairment in children,49.1,high
+142,Purba Champaran ,Bihar,health,Moderate risk of child undernutrition,37.9,medium
+143,Sheohar ,Bihar,health,Moderate growth challenges observed,34.4,medium
+144,Sheohar ,Bihar,health,Severe child undernutrition detected,42.2,high
+145,Sitamarhi ,Bihar,health,Severe growth impairment in children,54.2,high
+146,Sitamarhi ,Bihar,health,Severe child undernutrition detected,40.8,high
+147,Madhubani ,Bihar,health,Severe growth impairment in children,43.3,high
+148,Madhubani ,Bihar,health,Moderate risk of child undernutrition,36.0,medium
+149,Supaul ,Bihar,health,Severe growth impairment in children,42.3,high
+150,Supaul ,Bihar,health,Severe child undernutrition detected,45.0,high
+151,Araria ,Bihar,health,Severe growth impairment in children,49.9,high
+152,Araria ,Bihar,health,Severe child undernutrition detected,47.8,high
+153,Kishanganj ,Bihar,health,Moderate growth challenges observed,38.8,medium
+154,Kishanganj ,Bihar,health,Severe child undernutrition detected,41.1,high
+155,Purnia ,Bihar,health,Severe growth impairment in children,43.5,high
+156,Purnia ,Bihar,health,Severe child undernutrition detected,47.1,high
+157,Katihar ,Bihar,health,Severe growth impairment in children,43.9,high
+158,Katihar ,Bihar,health,Severe child undernutrition detected,48.1,high
+159,Madhepura ,Bihar,health,Severe growth impairment in children,46.3,high
+160,Madhepura ,Bihar,health,Severe child undernutrition detected,43.5,high
+161,Saharsa ,Bihar,health,Severe growth impairment in children,47.8,high
+162,Saharsa ,Bihar,health,Severe child undernutrition detected,42.7,high
+163,Darbhanga ,Bihar,health,Severe growth impairment in children,45.4,high
+164,Darbhanga ,Bihar,health,Moderate risk of child undernutrition,39.2,medium
+165,Muzaffarpur ,Bihar,health,Severe growth impairment in children,42.6,high
+166,Muzaffarpur ,Bihar,health,Moderate risk of child undernutrition,34.7,medium
+167,Gopalganj ,Bihar,health,Moderate growth challenges observed,34.2,medium
+168,Gopalganj ,Bihar,health,Moderate risk of child undernutrition,29.2,medium
+169,Siwan ,Bihar,health,Moderate growth challenges observed,36.7,medium
+170,Siwan ,Bihar,health,Moderate risk of child undernutrition,30.8,medium
+171,Saran ,Bihar,health,Moderate growth challenges observed,39.7,medium
+172,Saran ,Bihar,health,Severe child undernutrition detected,45.0,high
+173,Vaishali ,Bihar,health,Moderate growth challenges observed,38.3,medium
+174,Vaishali ,Bihar,health,Moderate risk of child undernutrition,38.4,medium
+175,Samastipur ,Bihar,health,Severe growth impairment in children,44.0,high
+176,Samastipur ,Bihar,health,Severe child undernutrition detected,42.8,high
+177,Begusarai ,Bihar,health,Moderate growth challenges observed,37.8,medium
+178,Begusarai ,Bihar,health,Moderate risk of child undernutrition,35.6,medium
+179,Khagaria ,Bihar,health,Moderate growth challenges observed,34.8,medium
+180,Khagaria ,Bihar,health,Moderate risk of child undernutrition,36.4,medium
+181,Bhagalpur ,Bihar,health,Moderate growth challenges observed,40.0,medium
+182,Bhagalpur ,Bihar,health,Severe child undernutrition detected,40.4,high
+183,Banka ,Bihar,health,Severe growth impairment in children,46.7,high
+184,Banka ,Bihar,health,Severe child undernutrition detected,45.8,high
+185,Munger ,Bihar,health,Moderate growth challenges observed,35.5,medium
+186,Munger ,Bihar,health,Moderate risk of child undernutrition,39.5,medium
+187,Lakhisarai ,Bihar,health,Severe growth impairment in children,42.7,high
+188,Lakhisarai ,Bihar,health,Severe child undernutrition detected,45.1,high
+189,Sheikhpura ,Bihar,health,Severe growth impairment in children,53.6,high
+190,Sheikhpura ,Bihar,health,Moderate risk of child undernutrition,37.6,medium
+191,Nalanda ,Bihar,health,Severe growth impairment in children,42.6,high
+192,Nalanda ,Bihar,health,Severe child undernutrition detected,46.7,high
+193,Patna ,Bihar,health,Moderate growth challenges observed,34.5,medium
+194,Patna ,Bihar,health,Moderate risk of child undernutrition,39.6,medium
+195,Bhojpur ,Bihar,health,Severe growth impairment in children,40.7,high
+196,Bhojpur ,Bihar,health,Severe child undernutrition detected,44.0,high
+197,Buxar ,Bihar,health,Moderate growth challenges observed,39.6,medium
+198,Buxar ,Bihar,health,Severe child undernutrition detected,45.3,high
+199,Kaimur (Bhabua) ,Bihar,health,Severe growth impairment in children,44.1,high
+200,Kaimur (Bhabua) ,Bihar,health,Severe child undernutrition detected,47.2,high
+201,Rohtas ,Bihar,health,Moderate growth challenges observed,40.0,medium
+202,Rohtas ,Bihar,health,Severe child undernutrition detected,48.2,high
+203,Aurangabad ,Bihar,health,Severe growth impairment in children,41.2,high
+204,Aurangabad ,Bihar,health,Severe child undernutrition detected,48.7,high
+205,Gaya ,Bihar,health,Severe growth impairment in children,47.4,high
+206,Gaya ,Bihar,health,Severe child undernutrition detected,43.5,high
+207,Nawada ,Bihar,health,Severe growth impairment in children,49.4,high
+208,Nawada ,Bihar,health,Moderate risk of child undernutrition,37.3,medium
+209,Jamui ,Bihar,health,Severe growth impairment in children,43.0,high
+210,Jamui ,Bihar,health,Moderate risk of child undernutrition,37.5,medium
+211,Jehanabad ,Bihar,health,Severe growth impairment in children,41.3,high
+212,Jehanabad ,Bihar,health,Severe child undernutrition detected,51.7,high
+213,Arwal ,Bihar,health,Severe growth impairment in children,45.6,high
+214,Arwal ,Bihar,health,Severe child undernutrition detected,52.9,high
+215,Chandigarh,Chandigarh,health,Moderate growth challenges observed,25.3,medium
+216,Chandigarh,Chandigarh,health,Moderate risk of child undernutrition,20.6,medium
+217,Koriya ,Chhattisgarh,health,Moderate growth challenges observed,32.1,medium
+218,Koriya ,Chhattisgarh,health,Moderate risk of child undernutrition,31.8,medium
+219,Jashpur ,Chhattisgarh,health,Moderate growth challenges observed,35.8,medium
+220,Jashpur ,Chhattisgarh,health,Moderate risk of child undernutrition,33.6,medium
+221,Raigarh ,Chhattisgarh,health,Moderate growth challenges observed,39.1,medium
+222,Raigarh ,Chhattisgarh,health,Moderate risk of child undernutrition,28.0,medium
+223,Korba ,Chhattisgarh,health,Moderate growth challenges observed,34.7,medium
+224,Korba ,Chhattisgarh,health,Moderate risk of child undernutrition,27.9,medium
+225,Janjgir - Champa ,Chhattisgarh,health,Moderate growth challenges observed,32.5,medium
+226,Janjgir - Champa ,Chhattisgarh,health,Moderate risk of child undernutrition,30.2,medium
+227,Kabeerdham ,Chhattisgarh,health,Moderate growth challenges observed,37.9,medium
+228,Kabeerdham ,Chhattisgarh,health,Moderate risk of child undernutrition,27.3,medium
+229,Rajnandgaon ,Chhattisgarh,health,Moderate growth challenges observed,27.6,medium
+230,Rajnandgaon ,Chhattisgarh,health,Moderate risk of child undernutrition,31.0,medium
+231,Mahasamund ,Chhattisgarh,health,Moderate growth challenges observed,36.8,medium
+232,Mahasamund ,Chhattisgarh,health,Moderate risk of child undernutrition,25.8,medium
+233,Dhamtari ,Chhattisgarh,health,Moderate growth challenges observed,30.5,medium
+234,Dhamtari ,Chhattisgarh,health,Moderate risk of child undernutrition,28.9,medium
+235,Uttar Bastar Kanker ,Chhattisgarh,health,Moderate growth challenges observed,24.8,medium
+236,Uttar Bastar Kanker ,Chhattisgarh,health,Moderate risk of child undernutrition,36.1,medium
+237,Narayanpur ,Chhattisgarh,health,Severe growth impairment in children,43.7,high
+238,Narayanpur ,Chhattisgarh,health,Moderate risk of child undernutrition,39.5,medium
+239,Bijapur ,Chhattisgarh,health,Severe growth impairment in children,53.8,high
+240,Bijapur ,Chhattisgarh,health,Severe child undernutrition detected,46.1,high
+241,Balod ,Chhattisgarh,health,Moderate growth challenges observed,33.6,medium
+242,Balod ,Chhattisgarh,health,Moderate risk of child undernutrition,36.0,medium
+243,Baloda Bazar ,Chhattisgarh,health,Severe growth impairment in children,40.9,high
+244,Baloda Bazar ,Chhattisgarh,health,Moderate risk of child undernutrition,34.1,medium
+245,Balrampur ,Chhattisgarh,health,Moderate growth challenges observed,35.1,medium
+246,Balrampur ,Chhattisgarh,health,Moderate risk of child undernutrition,38.8,medium
+247,Bastar ,Chhattisgarh,health,Severe growth impairment in children,48.1,high
+248,Bastar ,Chhattisgarh,health,Severe child undernutrition detected,45.2,high
+249,Bemetara ,Chhattisgarh,health,Moderate growth challenges observed,38.4,medium
+250,Bemetara ,Chhattisgarh,health,Moderate risk of child undernutrition,27.6,medium
+251,Bilaspur ,Chhattisgarh,health,Moderate growth challenges observed,25.7,medium
+252,Bilaspur ,Chhattisgarh,health,Moderate risk of child undernutrition,28.0,medium
+253,Dantewada ,Chhattisgarh,health,Severe growth impairment in children,45.6,high
+254,Dantewada ,Chhattisgarh,health,Severe child undernutrition detected,45.8,high
+255,Durg ,Chhattisgarh,health,Moderate growth challenges observed,38.9,medium
+256,Durg ,Chhattisgarh,health,Moderate risk of child undernutrition,27.7,medium
+257,Gariyaband ,Chhattisgarh,health,Moderate growth challenges observed,28.9,medium
+258,Gariyaband ,Chhattisgarh,health,Moderate risk of child undernutrition,22.1,medium
+259,Kodagaon ,Chhattisgarh,health,Moderate growth challenges observed,37.6,medium
+260,Kodagaon ,Chhattisgarh,health,Severe child undernutrition detected,42.2,high
+261,Mungeli ,Chhattisgarh,health,Moderate growth challenges observed,30.1,medium
+262,Mungeli ,Chhattisgarh,health,Moderate risk of child undernutrition,30.6,medium
+263,Raipur ,Chhattisgarh,health,Moderate growth challenges observed,32.2,medium
+264,Raipur ,Chhattisgarh,health,Moderate risk of child undernutrition,32.3,medium
+265,Sukma ,Chhattisgarh,health,Severe growth impairment in children,41.8,high
+266,Sukma ,Chhattisgarh,health,Moderate risk of child undernutrition,37.4,medium
+267,Surajpur ,Chhattisgarh,health,Moderate growth challenges observed,27.6,medium
+268,Surajpur ,Chhattisgarh,health,Moderate risk of child undernutrition,32.3,medium
+269,Surguja ,Chhattisgarh,health,Moderate growth challenges observed,29.4,medium
+270,Surguja ,Chhattisgarh,health,Moderate risk of child undernutrition,30.6,medium
+271,Diu ,Dadra and Nagar Haveli & Daman and Diu,health,Moderate growth challenges observed,33.9,medium
+272,Diu ,Dadra and Nagar Haveli & Daman and Diu,health,Moderate risk of child undernutrition,28.5,medium
+273,Daman ,Dadra and Nagar Haveli & Daman and Diu,health,Moderate growth challenges observed,30.0,medium
+274,Daman ,Dadra and Nagar Haveli & Daman and Diu,health,Moderate risk of child undernutrition,29.3,medium
+275,Dadra & Nagar Haveli ,Dadra and Nagar Haveli & Daman and Diu,health,Severe growth impairment in children,42.4,high
+276,Dadra & Nagar Haveli ,Dadra and Nagar Haveli & Daman and Diu,health,Severe child undernutrition detected,42.1,high
+277,North Goa ,Goa,health,Moderate growth challenges observed,24.2,medium
+278,North Goa ,Goa,health,Moderate risk of child undernutrition,25.8,medium
+279,South Goa ,Goa,health,Moderate growth challenges observed,28.3,medium
+280,South Goa ,Goa,health,Moderate risk of child undernutrition,21.0,medium
+281,Kachchh ,Gujarat,health,Moderate growth challenges observed,37.5,medium
+282,Kachchh ,Gujarat,health,Moderate risk of child undernutrition,33.4,medium
+283,Banas Kantha ,Gujarat,health,Moderate growth challenges observed,39.0,medium
+284,Banas Kantha ,Gujarat,health,Severe child undernutrition detected,44.1,high
+285,Patan ,Gujarat,health,Severe growth impairment in children,50.5,high
+286,Patan ,Gujarat,health,Severe child undernutrition detected,42.3,high
+287,Mahesana ,Gujarat,health,Moderate growth challenges observed,31.0,medium
+288,Mahesana ,Gujarat,health,Severe child undernutrition detected,41.4,high
+289,Gandhinagar ,Gujarat,health,Moderate growth challenges observed,38.1,medium
+290,Gandhinagar ,Gujarat,health,Severe child undernutrition detected,44.6,high
+291,Porbandar ,Gujarat,health,Minor growth concerns in children,18.2,low
+292,Porbandar ,Gujarat,health,Moderate risk of child undernutrition,25.5,medium
+293,Amreli ,Gujarat,health,Moderate growth challenges observed,35.3,medium
+294,Amreli ,Gujarat,health,Moderate risk of child undernutrition,30.6,medium
+295,Anand ,Gujarat,health,Moderate growth challenges observed,38.4,medium
+296,Anand ,Gujarat,health,Severe child undernutrition detected,46.6,high
+297,Dohad ,Gujarat,health,Severe growth impairment in children,55.3,high
+298,Dohad ,Gujarat,health,Severe child undernutrition detected,53.0,high
+299,Narmada ,Gujarat,health,Severe growth impairment in children,47.2,high
+300,Narmada ,Gujarat,health,Severe child undernutrition detected,52.8,high
+301,Bharuch ,Gujarat,health,Severe growth impairment in children,40.9,high
+302,Bharuch ,Gujarat,health,Severe child undernutrition detected,45.5,high
+303,The Dangs ,Gujarat,health,Moderate growth challenges observed,37.6,medium
+304,The Dangs ,Gujarat,health,Severe child undernutrition detected,53.1,high
+305,Navsari ,Gujarat,health,Moderate growth challenges observed,36.8,medium
+306,Navsari ,Gujarat,health,Severe child undernutrition detected,43.6,high
+307,Valsad ,Gujarat,health,Moderate growth challenges observed,37.8,medium
+308,Valsad ,Gujarat,health,Moderate risk of child undernutrition,34.8,medium
+309,Surat ,Gujarat,health,Moderate growth challenges observed,36.1,medium
+310,Surat ,Gujarat,health,Moderate risk of child undernutrition,32.5,medium
+311,Tapi ,Gujarat,health,Severe growth impairment in children,41.7,high
+312,Tapi ,Gujarat,health,Severe child undernutrition detected,51.8,high
+313,Ahmadabad ,Gujarat,health,Moderate growth challenges observed,35.5,medium
+314,Ahmadabad ,Gujarat,health,Moderate risk of child undernutrition,34.0,medium
+315,Aravali ,Gujarat,health,Severe growth impairment in children,47.1,high
+316,Aravali ,Gujarat,health,Severe child undernutrition detected,47.2,high
+317,Bhavnagar ,Gujarat,health,Moderate growth challenges observed,32.6,medium
+318,Bhavnagar ,Gujarat,health,Moderate risk of child undernutrition,39.5,medium
+319,Botad ,Gujarat,health,Moderate growth challenges observed,32.2,medium
+320,Botad ,Gujarat,health,Moderate risk of child undernutrition,32.3,medium
+321,Chhota Udaipur ,Gujarat,health,Severe growth impairment in children,48.6,high
+322,Chhota Udaipur ,Gujarat,health,Severe child undernutrition detected,48.1,high
+323,Devbhumi Dwarka ,Gujarat,health,Moderate growth challenges observed,30.2,medium
+324,Devbhumi Dwarka ,Gujarat,health,Moderate risk of child undernutrition,36.2,medium
+325,Gir Somnath ,Gujarat,health,Severe growth impairment in children,44.4,high
+326,Gir Somnath ,Gujarat,health,Moderate risk of child undernutrition,30.3,medium
+327,Jamnagar ,Gujarat,health,Moderate growth challenges observed,28.4,medium
+328,Jamnagar ,Gujarat,health,Moderate risk of child undernutrition,28.9,medium
+329,Junagadh ,Gujarat,health,Moderate growth challenges observed,37.3,medium
+330,Junagadh ,Gujarat,health,Moderate risk of child undernutrition,26.4,medium
+331,Kheda ,Gujarat,health,Moderate growth challenges observed,37.3,medium
+332,Kheda ,Gujarat,health,Moderate risk of child undernutrition,39.5,medium
+333,Mahisagar ,Gujarat,health,Severe growth impairment in children,43.4,high
+334,Mahisagar ,Gujarat,health,Severe child undernutrition detected,49.0,high
+335,Morbi ,Gujarat,health,Moderate growth challenges observed,32.9,medium
+336,Morbi ,Gujarat,health,Moderate risk of child undernutrition,32.3,medium
+337,Panch Mahals ,Gujarat,health,Severe growth impairment in children,47.1,high
+338,Panch Mahals ,Gujarat,health,Severe child undernutrition detected,51.9,high
+339,Rajkot ,Gujarat,health,Moderate growth challenges observed,38.9,medium
+340,Rajkot ,Gujarat,health,Moderate risk of child undernutrition,37.0,medium
+341,Sabar Kantha ,Gujarat,health,Moderate growth challenges observed,37.0,medium
+342,Sabar Kantha ,Gujarat,health,Severe child undernutrition detected,41.0,high
+343,Surendranagar ,Gujarat,health,Moderate growth challenges observed,39.2,medium
+344,Surendranagar ,Gujarat,health,Severe child undernutrition detected,41.8,high
+345,Vadodara ,Gujarat,health,Severe growth impairment in children,42.3,high
+346,Vadodara ,Gujarat,health,Moderate risk of child undernutrition,39.9,medium
+347,Panchkula ,Haryana,health,Moderate growth challenges observed,21.8,medium
+348,Panchkula ,Haryana,health,Mild undernutrition concerns,19.3,low
+349,Ambala ,Haryana,health,Moderate growth challenges observed,24.1,medium
+350,Ambala ,Haryana,health,Mild undernutrition concerns,13.7,low
+351,Yamunanagar ,Haryana,health,Moderate growth challenges observed,27.7,medium
+352,Yamunanagar ,Haryana,health,Moderate risk of child undernutrition,23.1,medium
+353,Kurukshetra ,Haryana,health,Moderate growth challenges observed,24.9,medium
+354,Kurukshetra ,Haryana,health,Moderate risk of child undernutrition,22.5,medium
+355,Kaithal ,Haryana,health,Moderate growth challenges observed,29.9,medium
+356,Kaithal ,Haryana,health,Moderate risk of child undernutrition,29.9,medium
+357,Karnal ,Haryana,health,Moderate growth challenges observed,29.2,medium
+358,Karnal ,Haryana,health,Moderate risk of child undernutrition,20.5,medium
+359,Panipat ,Haryana,health,Moderate growth challenges observed,25.1,medium
+360,Panipat ,Haryana,health,Mild undernutrition concerns,18.9,low
+361,Sonipat ,Haryana,health,Moderate growth challenges observed,23.6,medium
+362,Sonipat ,Haryana,health,Mild undernutrition concerns,12.7,low
+363,Jind ,Haryana,health,Moderate growth challenges observed,25.5,medium
+364,Jind ,Haryana,health,Moderate risk of child undernutrition,22.9,medium
+365,Fatehabad ,Haryana,health,Moderate growth challenges observed,24.6,medium
+366,Fatehabad ,Haryana,health,Moderate risk of child undernutrition,26.6,medium
+367,Sirsa ,Haryana,health,Moderate growth challenges observed,25.0,medium
+368,Sirsa ,Haryana,health,Moderate risk of child undernutrition,23.4,medium
+369,Hisar ,Haryana,health,Moderate growth challenges observed,27.8,medium
+370,Hisar ,Haryana,health,Moderate risk of child undernutrition,21.4,medium
+371,Rohtak ,Haryana,health,Moderate growth challenges observed,28.9,medium
+372,Rohtak ,Haryana,health,Moderate risk of child undernutrition,22.1,medium
+373,Jhajjar ,Haryana,health,Minor growth concerns in children,15.6,low
+374,Jhajjar ,Haryana,health,Mild undernutrition concerns,9.7,low
+375,Mahendragarh ,Haryana,health,Moderate growth challenges observed,25.2,medium
+376,Mahendragarh ,Haryana,health,Mild undernutrition concerns,15.4,low
+377,Rewari ,Haryana,health,Moderate growth challenges observed,25.9,medium
+378,Rewari ,Haryana,health,Moderate risk of child undernutrition,20.5,medium
+379,Gurgaon ,Haryana,health,Moderate growth challenges observed,22.1,medium
+380,Gurgaon ,Haryana,health,Moderate risk of child undernutrition,22.2,medium
+381,Mewat ,Haryana,health,Severe growth impairment in children,44.4,high
+382,Mewat ,Haryana,health,Moderate risk of child undernutrition,37.3,medium
+383,Faridabad ,Haryana,health,Moderate growth challenges observed,28.9,medium
+384,Faridabad ,Haryana,health,Mild undernutrition concerns,19.5,low
+385,Palwal ,Haryana,health,Moderate growth challenges observed,31.0,medium
+386,Palwal ,Haryana,health,Moderate risk of child undernutrition,21.0,medium
+387,Bhiwani ,Haryana,health,Moderate growth challenges observed,29.0,medium
+388,Bhiwani ,Haryana,health,Moderate risk of child undernutrition,20.6,medium
+389,Charkhi Dadri ,Haryana,health,Moderate growth challenges observed,23.9,medium
+390,Charkhi Dadri ,Haryana,health,Mild undernutrition concerns,16.9,low
+391,Chamba ,Himachal Pradesh,health,Severe growth impairment in children,42.6,high
+392,Chamba ,Himachal Pradesh,health,Moderate risk of child undernutrition,26.0,medium
+393,Kangra ,Himachal Pradesh,health,Moderate growth challenges observed,28.0,medium
+394,Kangra ,Himachal Pradesh,health,Moderate risk of child undernutrition,32.0,medium
+395,Lahul & Spiti ,Himachal Pradesh,health,Moderate growth challenges observed,28.5,medium
+396,Lahul & Spiti ,Himachal Pradesh,health,Mild undernutrition concerns,18.4,low
+397,Kullu ,Himachal Pradesh,health,Moderate growth challenges observed,35.9,medium
+398,Kullu ,Himachal Pradesh,health,Moderate risk of child undernutrition,25.6,medium
+399,Mandi ,Himachal Pradesh,health,Moderate growth challenges observed,31.3,medium
+400,Mandi ,Himachal Pradesh,health,Moderate risk of child undernutrition,21.3,medium
+401,Hamirpur ,Himachal Pradesh,health,Moderate growth challenges observed,27.3,medium
+402,Hamirpur ,Himachal Pradesh,health,Moderate risk of child undernutrition,23.6,medium
+403,Una ,Himachal Pradesh,health,Moderate growth challenges observed,24.7,medium
+404,Una ,Himachal Pradesh,health,Moderate risk of child undernutrition,25.8,medium
+405,Bilaspur ,Himachal Pradesh,health,Severe growth impairment in children,40.1,high
+406,Bilaspur ,Himachal Pradesh,health,Moderate risk of child undernutrition,38.8,medium
+407,Solan ,Himachal Pradesh,health,Moderate growth challenges observed,32.3,medium
+408,Solan ,Himachal Pradesh,health,Moderate risk of child undernutrition,26.7,medium
+409,Sirmaur ,Himachal Pradesh,health,Moderate growth challenges observed,28.6,medium
+410,Sirmaur ,Himachal Pradesh,health,Moderate risk of child undernutrition,24.2,medium
+411,Shimla ,Himachal Pradesh,health,Moderate growth challenges observed,27.1,medium
+412,Shimla ,Himachal Pradesh,health,Mild undernutrition concerns,14.9,low
+413,Kinnaur ,Himachal Pradesh,health,Moderate growth challenges observed,32.2,medium
+414,Kinnaur ,Himachal Pradesh,health,Mild undernutrition concerns,18.9,low
+415,Kupwara ,Jammu & Kashmir,health,Moderate growth challenges observed,24.9,medium
+416,Kupwara ,Jammu & Kashmir,health,Moderate risk of child undernutrition,25.5,medium
+417,Badgam ,Jammu & Kashmir,health,Moderate growth challenges observed,26.8,medium
+418,Badgam ,Jammu & Kashmir,health,Moderate risk of child undernutrition,20.6,medium
+419,Punch ,Jammu & Kashmir,health,Moderate growth challenges observed,25.9,medium
+420,Punch ,Jammu & Kashmir,health,Mild undernutrition concerns,18.8,low
+421,Rajouri ,Jammu & Kashmir,health,Moderate growth challenges observed,30.3,medium
+422,Rajouri ,Jammu & Kashmir,health,Moderate risk of child undernutrition,32.4,medium
+423,Kathua ,Jammu & Kashmir,health,Moderate growth challenges observed,21.8,medium
+424,Kathua ,Jammu & Kashmir,health,Moderate risk of child undernutrition,25.9,medium
+425,Baramula ,Jammu & Kashmir,health,Moderate growth challenges observed,23.2,medium
+426,Baramula ,Jammu & Kashmir,health,Mild undernutrition concerns,17.3,low
+427,Bandipore ,Jammu & Kashmir,health,Moderate growth challenges observed,25.2,medium
+428,Bandipore ,Jammu & Kashmir,health,Mild undernutrition concerns,16.8,low
+429,Srinagar ,Jammu & Kashmir,health,Moderate growth challenges observed,33.0,medium
+430,Srinagar ,Jammu & Kashmir,health,Mild undernutrition concerns,15.8,low
+431,Ganderbal ,Jammu & Kashmir,health,Minor growth concerns in children,18.5,low
+432,Ganderbal ,Jammu & Kashmir,health,Moderate risk of child undernutrition,20.1,medium
+433,Pulwama ,Jammu & Kashmir,health,Moderate growth challenges observed,22.4,medium
+434,Pulwama ,Jammu & Kashmir,health,Moderate risk of child undernutrition,20.2,medium
+435,Shupiyan ,Jammu & Kashmir,health,Moderate growth challenges observed,22.0,medium
+436,Shupiyan ,Jammu & Kashmir,health,Moderate risk of child undernutrition,33.5,medium
+437,Anantnag ,Jammu & Kashmir,health,Moderate growth challenges observed,28.2,medium
+438,Anantnag ,Jammu & Kashmir,health,Moderate risk of child undernutrition,28.3,medium
+439,Kulgam ,Jammu & Kashmir,health,Moderate growth challenges observed,28.4,medium
+440,Kulgam ,Jammu & Kashmir,health,Mild undernutrition concerns,15.3,low
+441,Doda ,Jammu & Kashmir,health,Moderate growth challenges observed,32.7,medium
+442,Doda ,Jammu & Kashmir,health,Mild undernutrition concerns,15.2,low
+443,Ramban ,Jammu & Kashmir,health,Moderate growth challenges observed,25.7,medium
+444,Ramban ,Jammu & Kashmir,health,Moderate risk of child undernutrition,21.2,medium
+445,Kishtwar ,Jammu & Kashmir,health,Moderate growth challenges observed,27.5,medium
+446,Kishtwar ,Jammu & Kashmir,health,Mild undernutrition concerns,17.7,low
+447,Udhampur ,Jammu & Kashmir,health,Moderate growth challenges observed,37.3,medium
+448,Udhampur ,Jammu & Kashmir,health,Moderate risk of child undernutrition,31.9,medium
+449,Reasi ,Jammu & Kashmir,health,Minor growth concerns in children,17.7,low
+450,Reasi ,Jammu & Kashmir,health,Mild undernutrition concerns,11.7,low
+451,Jammu ,Jammu & Kashmir,health,Moderate growth challenges observed,27.0,medium
+452,Jammu ,Jammu & Kashmir,health,Mild undernutrition concerns,17.6,low
+453,Samba ,Jammu & Kashmir,health,Moderate growth challenges observed,24.5,medium
+454,Samba ,Jammu & Kashmir,health,Mild undernutrition concerns,15.5,low
+455,Garhwa ,Jharkhand,health,Severe growth impairment in children,47.7,high
+456,Garhwa ,Jharkhand,health,Severe child undernutrition detected,40.6,high
+457,Chatra ,Jharkhand,health,Severe growth impairment in children,42.2,high
+458,Chatra ,Jharkhand,health,Moderate risk of child undernutrition,39.8,medium
+459,Kodarma ,Jharkhand,health,Moderate growth challenges observed,34.6,medium
+460,Kodarma ,Jharkhand,health,Moderate risk of child undernutrition,31.7,medium
+461,Giridih ,Jharkhand,health,Moderate growth challenges observed,31.9,medium
+462,Giridih ,Jharkhand,health,Moderate risk of child undernutrition,34.3,medium
+463,Deoghar ,Jharkhand,health,Severe growth impairment in children,41.7,high
+464,Deoghar ,Jharkhand,health,Moderate risk of child undernutrition,36.9,medium
+465,Godda ,Jharkhand,health,Moderate growth challenges observed,39.4,medium
+466,Godda ,Jharkhand,health,Severe child undernutrition detected,40.7,high
+467,Sahibganj ,Jharkhand,health,Severe growth impairment in children,49.1,high
+468,Sahibganj ,Jharkhand,health,Severe child undernutrition detected,44.8,high
+469,Pakur ,Jharkhand,health,Severe growth impairment in children,51.3,high
+470,Pakur ,Jharkhand,health,Severe child undernutrition detected,51.4,high
+471,Dhanbad ,Jharkhand,health,Moderate growth challenges observed,27.0,medium
+472,Dhanbad ,Jharkhand,health,Moderate risk of child undernutrition,25.1,medium
+473,Bokaro ,Jharkhand,health,Moderate growth challenges observed,36.2,medium
+474,Bokaro ,Jharkhand,health,Moderate risk of child undernutrition,32.3,medium
+475,Lohardaga ,Jharkhand,health,Severe growth impairment in children,40.7,high
+476,Lohardaga ,Jharkhand,health,Severe child undernutrition detected,43.4,high
+477,Purbi Singhbhum ,Jharkhand,health,Moderate growth challenges observed,35.9,medium
+478,Purbi Singhbhum ,Jharkhand,health,Severe child undernutrition detected,41.6,high
+479,Palamu ,Jharkhand,health,Severe growth impairment in children,43.7,high
+480,Palamu ,Jharkhand,health,Moderate risk of child undernutrition,37.3,medium
+481,Latehar ,Jharkhand,health,Severe growth impairment in children,40.1,high
+482,Latehar ,Jharkhand,health,Moderate risk of child undernutrition,39.4,medium
+483,Hazaribagh ,Jharkhand,health,Moderate growth challenges observed,37.8,medium
+484,Hazaribagh ,Jharkhand,health,Moderate risk of child undernutrition,32.5,medium
+485,Ramgarh ,Jharkhand,health,Moderate growth challenges observed,35.3,medium
+486,Ramgarh ,Jharkhand,health,Moderate risk of child undernutrition,35.3,medium
+487,Dumka ,Jharkhand,health,Moderate growth challenges observed,38.2,medium
+488,Dumka ,Jharkhand,health,Severe child undernutrition detected,44.9,high
+489,Jamtara ,Jharkhand,health,Severe growth impairment in children,41.9,high
+490,Jamtara ,Jharkhand,health,Severe child undernutrition detected,46.2,high
+491,Ranchi ,Jharkhand,health,Moderate growth challenges observed,28.3,medium
+492,Ranchi ,Jharkhand,health,Severe child undernutrition detected,40.6,high
+493,Khunti ,Jharkhand,health,Moderate growth challenges observed,38.5,medium
+494,Khunti ,Jharkhand,health,Severe child undernutrition detected,44.0,high
+495,Gumla ,Jharkhand,health,Severe growth impairment in children,40.2,high
+496,Gumla ,Jharkhand,health,Moderate risk of child undernutrition,38.7,medium
+497,Simdega ,Jharkhand,health,Severe growth impairment in children,42.2,high
+498,Simdega ,Jharkhand,health,Moderate risk of child undernutrition,37.0,medium
+499,Pashchimi Singhbhum ,Jharkhand,health,Severe growth impairment in children,60.6,high
+500,Pashchimi Singhbhum ,Jharkhand,health,Severe child undernutrition detected,62.4,high
+501,Saraikela-Kharsawan ,Jharkhand,health,Moderate growth challenges observed,40.0,medium
+502,Saraikela-Kharsawan ,Jharkhand,health,Severe child undernutrition detected,48.7,high
+503,Belgaum ,Karnataka,health,Moderate growth challenges observed,32.8,medium
+504,Belgaum ,Karnataka,health,Moderate risk of child undernutrition,36.9,medium
+505,Bagalkot ,Karnataka,health,Severe growth impairment in children,48.3,high
+506,Bagalkot ,Karnataka,health,Severe child undernutrition detected,42.3,high
+507,Bijapur ,Karnataka,health,Severe growth impairment in children,45.9,high
+508,Bijapur ,Karnataka,health,Moderate risk of child undernutrition,39.0,medium
+509,Bidar ,Karnataka,health,Moderate growth challenges observed,36.8,medium
+510,Bidar ,Karnataka,health,Moderate risk of child undernutrition,36.1,medium
+511,Raichur ,Karnataka,health,Moderate growth challenges observed,39.8,medium
+512,Raichur ,Karnataka,health,Severe child undernutrition detected,40.7,high
+513,Koppal ,Karnataka,health,Severe growth impairment in children,49.1,high
+514,Koppal ,Karnataka,health,Severe child undernutrition detected,45.8,high
+515,Gadag ,Karnataka,health,Severe growth impairment in children,45.2,high
+516,Gadag ,Karnataka,health,Moderate risk of child undernutrition,39.8,medium
+517,Dharwad ,Karnataka,health,Severe growth impairment in children,45.2,high
+518,Dharwad ,Karnataka,health,Severe child undernutrition detected,40.4,high
+519,Uttara Kannada ,Karnataka,health,Moderate growth challenges observed,29.6,medium
+520,Uttara Kannada ,Karnataka,health,Moderate risk of child undernutrition,33.3,medium
+521,Haveri ,Karnataka,health,Moderate growth challenges observed,29.9,medium
+522,Haveri ,Karnataka,health,Moderate risk of child undernutrition,35.0,medium
+523,Bellary ,Karnataka,health,Moderate growth challenges observed,36.1,medium
+524,Bellary ,Karnataka,health,Moderate risk of child undernutrition,36.5,medium
+525,Chitradurga ,Karnataka,health,Moderate growth challenges observed,36.0,medium
+526,Chitradurga ,Karnataka,health,Moderate risk of child undernutrition,32.4,medium
+527,Davanagere ,Karnataka,health,Moderate growth challenges observed,38.4,medium
+528,Davanagere ,Karnataka,health,Moderate risk of child undernutrition,32.8,medium
+529,Shimoga ,Karnataka,health,Moderate growth challenges observed,29.0,medium
+530,Shimoga ,Karnataka,health,Moderate risk of child undernutrition,34.4,medium
+531,Udupi ,Karnataka,health,Moderate growth challenges observed,23.1,medium
+532,Udupi ,Karnataka,health,Moderate risk of child undernutrition,21.0,medium
+533,Chikmagalur ,Karnataka,health,Moderate growth challenges observed,27.3,medium
+534,Chikmagalur ,Karnataka,health,Moderate risk of child undernutrition,25.4,medium
+535,Tumkur ,Karnataka,health,Severe growth impairment in children,40.3,high
+536,Tumkur ,Karnataka,health,Moderate risk of child undernutrition,26.7,medium
+537,Bangalore ,Karnataka,health,Moderate growth challenges observed,31.3,medium
+538,Bangalore ,Karnataka,health,Moderate risk of child undernutrition,28.1,medium
+539,Mandya ,Karnataka,health,Moderate growth challenges observed,24.3,medium
+540,Mandya ,Karnataka,health,Mild undernutrition concerns,16.7,low
+541,Hassan ,Karnataka,health,Moderate growth challenges observed,27.1,medium
+542,Hassan ,Karnataka,health,Moderate risk of child undernutrition,23.8,medium
+543,Dakshina Kannada ,Karnataka,health,Moderate growth challenges observed,25.1,medium
+544,Dakshina Kannada ,Karnataka,health,Moderate risk of child undernutrition,26.4,medium
+545,Kodagu ,Karnataka,health,Moderate growth challenges observed,30.4,medium
+546,Kodagu ,Karnataka,health,Moderate risk of child undernutrition,22.6,medium
+547,Mysore ,Karnataka,health,Moderate growth challenges observed,27.5,medium
+548,Mysore ,Karnataka,health,Moderate risk of child undernutrition,28.2,medium
+549,Chamarajanagar ,Karnataka,health,Moderate growth challenges observed,32.2,medium
+550,Chamarajanagar ,Karnataka,health,Moderate risk of child undernutrition,28.7,medium
+551,Gulbarga ,Karnataka,health,Moderate growth challenges observed,34.5,medium
+552,Gulbarga ,Karnataka,health,Moderate risk of child undernutrition,36.2,medium
+553,Yadgir ,Karnataka,health,Severe growth impairment in children,57.6,high
+554,Yadgir ,Karnataka,health,Severe child undernutrition detected,45.2,high
+555,Kolar ,Karnataka,health,Moderate growth challenges observed,31.1,medium
+556,Kolar ,Karnataka,health,Mild undernutrition concerns,15.7,low
+557,Chikkaballapura ,Karnataka,health,Moderate growth challenges observed,31.3,medium
+558,Chikkaballapura ,Karnataka,health,Moderate risk of child undernutrition,25.2,medium
+559,Bangalore Rural ,Karnataka,health,Moderate growth challenges observed,36.6,medium
+560,Bangalore Rural ,Karnataka,health,Moderate risk of child undernutrition,23.8,medium
+561,Ramanagara ,Karnataka,health,Minor growth concerns in children,15.6,low
+562,Ramanagara ,Karnataka,health,Mild undernutrition concerns,19.8,low
+563,Kasaragod ,Kerala,health,Moderate growth challenges observed,25.3,medium
+564,Kasaragod ,Kerala,health,Moderate risk of child undernutrition,21.4,medium
+565,Kannur ,Kerala,health,Minor growth concerns in children,19.4,low
+566,Kannur ,Kerala,health,Mild undernutrition concerns,17.9,low
+567,Wayanad ,Kerala,health,Moderate growth challenges observed,31.3,medium
+568,Wayanad ,Kerala,health,Moderate risk of child undernutrition,22.5,medium
+569,Kozhikode ,Kerala,health,Moderate growth challenges observed,21.3,medium
+570,Kozhikode ,Kerala,health,Mild undernutrition concerns,18.9,low
+571,Malappuram ,Kerala,health,Moderate growth challenges observed,29.4,medium
+572,Malappuram ,Kerala,health,Moderate risk of child undernutrition,21.4,medium
+573,Palakkad ,Kerala,health,Moderate growth challenges observed,29.7,medium
+574,Palakkad ,Kerala,health,Moderate risk of child undernutrition,27.7,medium
+575,Thrissur ,Kerala,health,Moderate growth challenges observed,22.0,medium
+576,Thrissur ,Kerala,health,Mild undernutrition concerns,17.3,low
+577,Ernakulam ,Kerala,health,Moderate growth challenges observed,22.0,medium
+578,Ernakulam ,Kerala,health,Mild undernutrition concerns,19.4,low
+579,Idukki ,Kerala,health,Moderate growth challenges observed,24.3,medium
+580,Idukki ,Kerala,health,Moderate risk of child undernutrition,23.6,medium
+581,Kottayam ,Kerala,health,Moderate growth challenges observed,23.4,medium
+582,Kottayam ,Kerala,health,Mild undernutrition concerns,17.3,low
+583,Alappuzha ,Kerala,health,Moderate growth challenges observed,20.1,medium
+584,Alappuzha ,Kerala,health,Moderate risk of child undernutrition,20.4,medium
+585,Pathanamthitta ,Kerala,health,Moderate growth challenges observed,22.7,medium
+586,Pathanamthitta ,Kerala,health,Mild undernutrition concerns,11.2,low
+587,Kollam ,Kerala,health,Minor growth concerns in children,15.5,low
+588,Kollam ,Kerala,health,Mild undernutrition concerns,17.0,low
+589,Thiruvananthapuram ,Kerala,health,Minor growth concerns in children,19.5,low
+590,Thiruvananthapuram ,Kerala,health,Mild undernutrition concerns,15.2,low
+591,Leh(Ladakh) ,Ladakh,health,Moderate growth challenges observed,24.3,medium
+592,Leh(Ladakh) ,Ladakh,health,Mild undernutrition concerns,19.0,low
+593,Kargil ,Ladakh,health,Moderate growth challenges observed,36.5,medium
+594,Kargil ,Ladakh,health,Moderate risk of child undernutrition,21.8,medium
+595,Lakshadweep , Lakshadweep ,health,Moderate growth challenges observed,32.0,medium
+596,Lakshadweep , Lakshadweep ,health,Moderate risk of child undernutrition,25.8,medium
+597,Sheopur ,Madhya Pradesh,health,Severe growth impairment in children,45.8,high
+598,Sheopur ,Madhya Pradesh,health,Moderate risk of child undernutrition,37.7,medium
+599,Morena ,Madhya Pradesh,health,Moderate growth challenges observed,40.0,medium
+600,Morena ,Madhya Pradesh,health,Moderate risk of child undernutrition,29.6,medium
+601,Bhind ,Madhya Pradesh,health,Moderate growth challenges observed,32.2,medium
+602,Bhind ,Madhya Pradesh,health,Moderate risk of child undernutrition,29.0,medium
+603,Gwalior ,Madhya Pradesh,health,Severe growth impairment in children,40.1,high
+604,Gwalior ,Madhya Pradesh,health,Moderate risk of child undernutrition,33.0,medium
+605,Datia ,Madhya Pradesh,health,Moderate growth challenges observed,36.8,medium
+606,Datia ,Madhya Pradesh,health,Moderate risk of child undernutrition,29.4,medium
+607,Shivpuri ,Madhya Pradesh,health,Moderate growth challenges observed,39.2,medium
+608,Shivpuri ,Madhya Pradesh,health,Moderate risk of child undernutrition,36.1,medium
+609,Tikamgarh ,Madhya Pradesh,health,Moderate growth challenges observed,27.5,medium
+610,Tikamgarh ,Madhya Pradesh,health,Moderate risk of child undernutrition,34.9,medium
+611,Chhatarpur ,Madhya Pradesh,health,Severe growth impairment in children,45.1,high
+612,Chhatarpur ,Madhya Pradesh,health,Moderate risk of child undernutrition,34.6,medium
+613,Panna ,Madhya Pradesh,health,Severe growth impairment in children,45.1,high
+614,Panna ,Madhya Pradesh,health,Moderate risk of child undernutrition,39.2,medium
+615,Sagar ,Madhya Pradesh,health,Severe growth impairment in children,42.7,high
+616,Sagar ,Madhya Pradesh,health,Moderate risk of child undernutrition,35.8,medium
+617,Damoh ,Madhya Pradesh,health,Severe growth impairment in children,40.3,high
+618,Damoh ,Madhya Pradesh,health,Moderate risk of child undernutrition,32.3,medium
+619,Satna ,Madhya Pradesh,health,Severe growth impairment in children,49.4,high
+620,Satna ,Madhya Pradesh,health,Moderate risk of child undernutrition,31.2,medium
+621,Rewa ,Madhya Pradesh,health,Moderate growth challenges observed,37.0,medium
+622,Rewa ,Madhya Pradesh,health,Moderate risk of child undernutrition,31.5,medium
+623,Umaria ,Madhya Pradesh,health,Severe growth impairment in children,45.3,high
+624,Umaria ,Madhya Pradesh,health,Moderate risk of child undernutrition,36.6,medium
+625,Neemuch ,Madhya Pradesh,health,Moderate growth challenges observed,33.0,medium
+626,Neemuch ,Madhya Pradesh,health,Moderate risk of child undernutrition,27.7,medium
+627,Mandsaur ,Madhya Pradesh,health,Moderate growth challenges observed,30.9,medium
+628,Mandsaur ,Madhya Pradesh,health,Moderate risk of child undernutrition,22.9,medium
+629,Ratlam ,Madhya Pradesh,health,Moderate growth challenges observed,29.0,medium
+630,Ratlam ,Madhya Pradesh,health,Moderate risk of child undernutrition,28.6,medium
+631,Ujjain ,Madhya Pradesh,health,Moderate growth challenges observed,34.7,medium
+632,Ujjain ,Madhya Pradesh,health,Moderate risk of child undernutrition,36.2,medium
+633,Dewas ,Madhya Pradesh,health,Moderate growth challenges observed,36.8,medium
+634,Dewas ,Madhya Pradesh,health,Moderate risk of child undernutrition,30.7,medium
+635,Dhar ,Madhya Pradesh,health,Moderate growth challenges observed,28.8,medium
+636,Dhar ,Madhya Pradesh,health,Moderate risk of child undernutrition,35.9,medium
+637,Indore ,Madhya Pradesh,health,Moderate growth challenges observed,28.7,medium
+638,Indore ,Madhya Pradesh,health,Moderate risk of child undernutrition,24.9,medium
+639,Khargone (West Nimar) ,Madhya Pradesh,health,Moderate growth challenges observed,31.4,medium
+640,Khargone (West Nimar) ,Madhya Pradesh,health,Severe child undernutrition detected,44.0,high
+641,Barwani ,Madhya Pradesh,health,Severe growth impairment in children,45.8,high
+642,Barwani ,Madhya Pradesh,health,Severe child undernutrition detected,41.0,high
+643,Rajgarh ,Madhya Pradesh,health,Moderate growth challenges observed,27.6,medium
+644,Rajgarh ,Madhya Pradesh,health,Moderate risk of child undernutrition,26.8,medium
+645,Vidisha ,Madhya Pradesh,health,Moderate growth challenges observed,36.5,medium
+646,Vidisha ,Madhya Pradesh,health,Moderate risk of child undernutrition,34.4,medium
+647,Bhopal ,Madhya Pradesh,health,Minor growth concerns in children,19.9,low
+648,Bhopal ,Madhya Pradesh,health,Moderate risk of child undernutrition,29.1,medium
+649,Sehore ,Madhya Pradesh,health,Moderate growth challenges observed,21.9,medium
+650,Sehore ,Madhya Pradesh,health,Moderate risk of child undernutrition,27.6,medium
+651,Raisen ,Madhya Pradesh,health,Moderate growth challenges observed,30.4,medium
+652,Raisen ,Madhya Pradesh,health,Moderate risk of child undernutrition,25.4,medium
+653,Betul ,Madhya Pradesh,health,Moderate growth challenges observed,30.8,medium
+654,Betul ,Madhya Pradesh,health,Moderate risk of child undernutrition,31.4,medium
+655,Harda ,Madhya Pradesh,health,Moderate growth challenges observed,38.8,medium
+656,Harda ,Madhya Pradesh,health,Moderate risk of child undernutrition,34.7,medium
+657,Hoshangabad ,Madhya Pradesh,health,Moderate growth challenges observed,34.8,medium
+658,Hoshangabad ,Madhya Pradesh,health,Moderate risk of child undernutrition,27.2,medium
+659,Katni ,Madhya Pradesh,health,Severe growth impairment in children,49.5,high
+660,Katni ,Madhya Pradesh,health,Severe child undernutrition detected,44.0,high
+661,Jabalpur ,Madhya Pradesh,health,Minor growth concerns in children,-18.0,low
+662,Jabalpur ,Madhya Pradesh,health,Mild undernutrition concerns,-31.3,low
+663,Narsimhapur ,Madhya Pradesh,health,Moderate growth challenges observed,32.0,medium
+664,Narsimhapur ,Madhya Pradesh,health,Moderate risk of child undernutrition,28.1,medium
+665,Dindori ,Madhya Pradesh,health,Moderate growth challenges observed,38.9,medium
+666,Dindori ,Madhya Pradesh,health,Moderate risk of child undernutrition,33.6,medium
+667,Mandla ,Madhya Pradesh,health,Moderate growth challenges observed,32.1,medium
+668,Mandla ,Madhya Pradesh,health,Moderate risk of child undernutrition,33.0,medium
+669,Chhindwara ,Madhya Pradesh,health,Moderate growth challenges observed,23.9,medium
+670,Chhindwara ,Madhya Pradesh,health,Moderate risk of child undernutrition,32.8,medium
+671,Seoni ,Madhya Pradesh,health,Moderate growth challenges observed,23.5,medium
+672,Seoni ,Madhya Pradesh,health,Moderate risk of child undernutrition,31.1,medium
+673,Balaghat ,Madhya Pradesh,health,Severe growth impairment in children,41.9,high
+674,Balaghat ,Madhya Pradesh,health,Severe child undernutrition detected,44.9,high
+675,Guna ,Madhya Pradesh,health,Moderate growth challenges observed,31.9,medium
+676,Guna ,Madhya Pradesh,health,Moderate risk of child undernutrition,25.1,medium
+677,Ashoknagar ,Madhya Pradesh,health,Moderate growth challenges observed,32.6,medium
+678,Ashoknagar ,Madhya Pradesh,health,Moderate risk of child undernutrition,31.1,medium
+679,Shahdol ,Madhya Pradesh,health,Severe growth impairment in children,44.0,high
+680,Shahdol ,Madhya Pradesh,health,Moderate risk of child undernutrition,39.2,medium
+681,Anuppur ,Madhya Pradesh,health,Moderate growth challenges observed,24.0,medium
+682,Anuppur ,Madhya Pradesh,health,Moderate risk of child undernutrition,30.7,medium
+683,Sidhi ,Madhya Pradesh,health,Moderate growth challenges observed,39.1,medium
+684,Sidhi ,Madhya Pradesh,health,Moderate risk of child undernutrition,32.8,medium
+685,Singrauli ,Madhya Pradesh,health,Moderate growth challenges observed,37.3,medium
+686,Singrauli ,Madhya Pradesh,health,Moderate risk of child undernutrition,36.0,medium
+687,Jhabua ,Madhya Pradesh,health,Severe growth impairment in children,49.3,high
+688,Jhabua ,Madhya Pradesh,health,Severe child undernutrition detected,41.7,high
+689,Alirajpur ,Madhya Pradesh,health,Moderate growth challenges observed,34.6,medium
+690,Alirajpur ,Madhya Pradesh,health,Moderate risk of child undernutrition,31.6,medium
+691,Khandwa (East Nimar) ,Madhya Pradesh,health,Moderate growth challenges observed,38.4,medium
+692,Khandwa (East Nimar) ,Madhya Pradesh,health,Moderate risk of child undernutrition,35.3,medium
+693,Burhanpur ,Madhya Pradesh,health,Moderate growth challenges observed,38.7,medium
+694,Burhanpur ,Madhya Pradesh,health,Severe child undernutrition detected,47.2,high
+695,Agar Malwa ,Madhya Pradesh,health,Severe growth impairment in children,40.3,high
+696,Agar Malwa ,Madhya Pradesh,health,Moderate risk of child undernutrition,35.7,medium
+697,Shajapur ,Madhya Pradesh,health,Moderate growth challenges observed,27.8,medium
+698,Shajapur ,Madhya Pradesh,health,Moderate risk of child undernutrition,27.6,medium
+699,Nandurbar ,Maharastra,health,Severe growth impairment in children,45.8,high
+700,Nandurbar ,Maharastra,health,Severe child undernutrition detected,57.2,high
+701,Dhule ,Maharastra,health,Moderate growth challenges observed,37.6,medium
+702,Dhule ,Maharastra,health,Severe child undernutrition detected,46.0,high
+703,Jalgaon ,Maharastra,health,Moderate growth challenges observed,36.3,medium
+704,Jalgaon ,Maharastra,health,Moderate risk of child undernutrition,36.9,medium
+705,Buldana ,Maharastra,health,Severe growth impairment in children,45.0,high
+706,Buldana ,Maharastra,health,Severe child undernutrition detected,47.2,high
+707,Akola ,Maharastra,health,Moderate growth challenges observed,31.8,medium
+708,Akola ,Maharastra,health,Moderate risk of child undernutrition,30.8,medium
+709,Washim ,Maharastra,health,Moderate growth challenges observed,35.3,medium
+710,Washim ,Maharastra,health,Moderate risk of child undernutrition,39.3,medium
+711,Amravati ,Maharastra,health,Moderate growth challenges observed,29.0,medium
+712,Amravati ,Maharastra,health,Moderate risk of child undernutrition,38.0,medium
+713,Wardha ,Maharastra,health,Moderate growth challenges observed,27.7,medium
+714,Wardha ,Maharastra,health,Moderate risk of child undernutrition,31.3,medium
+715,Nagpur ,Maharastra,health,Moderate growth challenges observed,27.6,medium
+716,Nagpur ,Maharastra,health,Moderate risk of child undernutrition,33.9,medium
+717,Bhandara ,Maharastra,health,Moderate growth challenges observed,31.3,medium
+718,Bhandara ,Maharastra,health,Moderate risk of child undernutrition,33.9,medium
+719,Gondiya ,Maharastra,health,Moderate growth challenges observed,36.9,medium
+720,Gondiya ,Maharastra,health,Moderate risk of child undernutrition,35.6,medium
+721,Gadchiroli ,Maharastra,health,Moderate growth challenges observed,35.7,medium
+722,Gadchiroli ,Maharastra,health,Moderate risk of child undernutrition,35.4,medium
+723,Chandrapur ,Maharastra,health,Moderate growth challenges observed,37.3,medium
+724,Chandrapur ,Maharastra,health,Severe child undernutrition detected,46.6,high
+725,Yavatmal ,Maharastra,health,Moderate growth challenges observed,36.6,medium
+726,Yavatmal ,Maharastra,health,Moderate risk of child undernutrition,39.4,medium
+727,Nanded ,Maharastra,health,Moderate growth challenges observed,36.0,medium
+728,Nanded ,Maharastra,health,Moderate risk of child undernutrition,35.2,medium
+729,Hingoli ,Maharastra,health,Moderate growth challenges observed,37.4,medium
+730,Hingoli ,Maharastra,health,Moderate risk of child undernutrition,38.9,medium
+731,Parbhani ,Maharastra,health,Moderate growth challenges observed,37.6,medium
+732,Parbhani ,Maharastra,health,Severe child undernutrition detected,41.8,high
+733,Jalna ,Maharastra,health,Moderate growth challenges observed,38.0,medium
+734,Jalna ,Maharastra,health,Moderate risk of child undernutrition,39.0,medium
+735,Aurangabad ,Maharastra,health,Moderate growth challenges observed,34.2,medium
+736,Aurangabad ,Maharastra,health,Severe child undernutrition detected,42.9,high
+737,Nashik ,Maharastra,health,Severe growth impairment in children,42.2,high
+738,Nashik ,Maharastra,health,Severe child undernutrition detected,44.8,high
+739,Mumbai Suburban ,Maharastra,health,Moderate growth challenges observed,37.2,medium
+740,Mumbai Suburban ,Maharastra,health,Moderate risk of child undernutrition,24.6,medium
+741,Mumbai ,Maharastra,health,Moderate growth challenges observed,26.6,medium
+742,Mumbai ,Maharastra,health,Moderate risk of child undernutrition,29.6,medium
+743,Raigarh ,Maharastra,health,Moderate growth challenges observed,35.8,medium
+744,Raigarh ,Maharastra,health,Moderate risk of child undernutrition,34.1,medium
+745,Pune ,Maharastra,health,Moderate growth challenges observed,30.7,medium
+746,Pune ,Maharastra,health,Moderate risk of child undernutrition,32.7,medium
+747,Ahmadnagar ,Maharastra,health,Moderate growth challenges observed,31.7,medium
+748,Ahmadnagar ,Maharastra,health,Severe child undernutrition detected,41.2,high
+749,Bid ,Maharastra,health,Severe growth impairment in children,40.8,high
+750,Bid ,Maharastra,health,Moderate risk of child undernutrition,36.8,medium
+751,Latur ,Maharastra,health,Severe growth impairment in children,43.2,high
+752,Latur ,Maharastra,health,Moderate risk of child undernutrition,33.9,medium
+753,Osmanabad ,Maharastra,health,Moderate growth challenges observed,37.2,medium
+754,Osmanabad ,Maharastra,health,Moderate risk of child undernutrition,32.5,medium
+755,Solapur ,Maharastra,health,Moderate growth challenges observed,36.3,medium
+756,Solapur ,Maharastra,health,Moderate risk of child undernutrition,32.9,medium
+757,Satara ,Maharastra,health,Moderate growth challenges observed,20.2,medium
+758,Satara ,Maharastra,health,Moderate risk of child undernutrition,28.0,medium
+759,Ratnagiri ,Maharastra,health,Moderate growth challenges observed,31.7,medium
+760,Ratnagiri ,Maharastra,health,Moderate risk of child undernutrition,29.5,medium
+761,Sindhudurg ,Maharastra,health,Moderate growth challenges observed,30.8,medium
+762,Sindhudurg ,Maharastra,health,Moderate risk of child undernutrition,32.0,medium
+763,Kolhapur ,Maharastra,health,Moderate growth challenges observed,33.6,medium
+764,Kolhapur ,Maharastra,health,Moderate risk of child undernutrition,34.7,medium
+765,Sangli ,Maharastra,health,Moderate growth challenges observed,35.0,medium
+766,Sangli ,Maharastra,health,Moderate risk of child undernutrition,27.2,medium
+767,Palghar ,Maharastra,health,Moderate growth challenges observed,33.0,medium
+768,Palghar ,Maharastra,health,Moderate risk of child undernutrition,37.1,medium
+769,Thane ,Maharastra,health,Severe growth impairment in children,40.8,high
+770,Thane ,Maharastra,health,Moderate risk of child undernutrition,30.8,medium
+771,Senapati ,Manipur,health,Moderate growth challenges observed,27.3,medium
+772,Senapati ,Manipur,health,Mild undernutrition concerns,12.9,low
+773,Tamenglong ,Manipur,health,Moderate growth challenges observed,27.1,medium
+774,Tamenglong ,Manipur,health,Mild undernutrition concerns,19.3,low
+775,Churachandpur ,Manipur,health,Moderate growth challenges observed,25.1,medium
+776,Churachandpur ,Manipur,health,Mild undernutrition concerns,9.8,low
+777,Bishnupur ,Manipur,health,Minor growth concerns in children,15.5,low
+778,Bishnupur ,Manipur,health,Mild undernutrition concerns,11.7,low
+779,Thoubal ,Manipur,health,Moderate growth challenges observed,31.5,medium
+780,Thoubal ,Manipur,health,Mild undernutrition concerns,14.9,low
+781,Imphal West ,Manipur,health,Minor growth concerns in children,15.6,low
+782,Imphal West ,Manipur,health,Mild undernutrition concerns,10.2,low
+783,Imphal East ,Manipur,health,Minor growth concerns in children,18.4,low
+784,Imphal East ,Manipur,health,Mild undernutrition concerns,14.4,low
+785,Ukhrul ,Manipur,health,Moderate growth challenges observed,27.1,medium
+786,Ukhrul ,Manipur,health,Mild undernutrition concerns,16.0,low
+787,Chandel ,Manipur,health,Moderate growth challenges observed,34.0,medium
+788,Chandel ,Manipur,health,Mild undernutrition concerns,14.7,low
+789,South Garo Hills ,Meghalaya,health,Moderate growth challenges observed,29.8,medium
+790,South Garo Hills ,Meghalaya,health,Moderate risk of child undernutrition,20.8,medium
+791,Ribhoi ,Meghalaya,health,Severe growth impairment in children,42.5,high
+792,Ribhoi ,Meghalaya,health,Moderate risk of child undernutrition,29.6,medium
+793,East Khasi Hills ,Meghalaya,health,Severe growth impairment in children,44.6,high
+794,East Khasi Hills ,Meghalaya,health,Moderate risk of child undernutrition,23.8,medium
+795,East Garo Hills ,Meghalaya,health,Moderate growth challenges observed,39.7,medium
+796,East Garo Hills ,Meghalaya,health,Moderate risk of child undernutrition,26.5,medium
+797,East Jantia Hills ,Meghalaya,health,Severe growth impairment in children,49.8,high
+798,East Jantia Hills ,Meghalaya,health,Moderate risk of child undernutrition,23.6,medium
+799,North Garo Hills ,Meghalaya,health,Moderate growth challenges observed,35.6,medium
+800,North Garo Hills ,Meghalaya,health,Mild undernutrition concerns,15.8,low
+801,South West Garo Hills ,Meghalaya,health,Moderate growth challenges observed,32.2,medium
+802,South West Garo Hills ,Meghalaya,health,Moderate risk of child undernutrition,26.4,medium
+803,South West Khasi Hills ,Meghalaya,health,Severe growth impairment in children,51.4,high
+804,South West Khasi Hills ,Meghalaya,health,Moderate risk of child undernutrition,27.6,medium
+805,West Garo Hills ,Meghalaya,health,Moderate growth challenges observed,39.5,medium
+806,West Garo Hills ,Meghalaya,health,Moderate risk of child undernutrition,26.3,medium
+807,West Jaintia Hills ,Meghalaya,health,Severe growth impairment in children,48.7,high
+808,West Jaintia Hills ,Meghalaya,health,Moderate risk of child undernutrition,28.3,medium
+809,West Khasi Hills ,Meghalaya,health,Severe growth impairment in children,59.0,high
+810,West Khasi Hills ,Meghalaya,health,Moderate risk of child undernutrition,31.1,medium
+811,Chandel ,Mizoram,health,Moderate growth challenges observed,34.0,medium
+812,Chandel ,Mizoram,health,Mild undernutrition concerns,14.7,low
+813,Mamit ,Mizoram,health,Moderate growth challenges observed,26.4,medium
+814,Mamit ,Mizoram,health,Mild undernutrition concerns,13.9,low
+815,Kolasib ,Mizoram,health,Moderate growth challenges observed,30.4,medium
+816,Kolasib ,Mizoram,health,Mild undernutrition concerns,12.6,low
+817,Aizawl ,Mizoram,health,Moderate growth challenges observed,25.3,medium
+818,Aizawl ,Mizoram,health,Mild undernutrition concerns,9.6,low
+819,Champhai ,Mizoram,health,Moderate growth challenges observed,27.2,medium
+820,Champhai ,Mizoram,health,Mild undernutrition concerns,13.1,low
+821,Serchhip ,Mizoram,health,Moderate growth challenges observed,31.8,medium
+822,Serchhip ,Mizoram,health,Mild undernutrition concerns,14.4,low
+823,Lunglei ,Mizoram,health,Moderate growth challenges observed,26.5,medium
+824,Lunglei ,Mizoram,health,Mild undernutrition concerns,11.1,low
+825,Lawngtlai ,Mizoram,health,Moderate growth challenges observed,32.7,medium
+826,Lawngtlai ,Mizoram,health,Mild undernutrition concerns,16.9,low
+827,Mon ,Nagaland,health,Moderate growth challenges observed,35.5,medium
+828,Mon ,Nagaland,health,Moderate risk of child undernutrition,23.3,medium
+829,Mokokchung ,Nagaland,health,Moderate growth challenges observed,31.4,medium
+830,Mokokchung ,Nagaland,health,Moderate risk of child undernutrition,22.9,medium
+831,Zunheboto ,Nagaland,health,Severe growth impairment in children,44.0,high
+832,Zunheboto ,Nagaland,health,Severe child undernutrition detected,44.5,high
+833,Wokha ,Nagaland,health,Moderate growth challenges observed,26.3,medium
+834,Wokha ,Nagaland,health,Moderate risk of child undernutrition,28.0,medium
+835,Dimapur ,Nagaland,health,Moderate growth challenges observed,28.3,medium
+836,Dimapur ,Nagaland,health,Moderate risk of child undernutrition,29.8,medium
+837,Phek ,Nagaland,health,Moderate growth challenges observed,28.0,medium
+838,Phek ,Nagaland,health,Mild undernutrition concerns,15.6,low
+839,Tuensang ,Nagaland,health,Moderate growth challenges observed,37.1,medium
+840,Tuensang ,Nagaland,health,Moderate risk of child undernutrition,34.2,medium
+841,Longleng ,Nagaland,health,Moderate growth challenges observed,34.1,medium
+842,Longleng ,Nagaland,health,Moderate risk of child undernutrition,25.7,medium
+843,Kiphire ,Nagaland,health,Moderate growth challenges observed,36.9,medium
+844,Kiphire ,Nagaland,health,Moderate risk of child undernutrition,25.0,medium
+845,Kohima ,Nagaland,health,Moderate growth challenges observed,28.3,medium
+846,Kohima ,Nagaland,health,Moderate risk of child undernutrition,22.1,medium
+847,Peren ,Nagaland,health,Moderate growth challenges observed,34.9,medium
+848,Peren ,Nagaland,health,Moderate risk of child undernutrition,20.7,medium
+849,Central ,NCT of Delhi,health,Moderate growth challenges observed,33.5,medium
+850,Central ,NCT of Delhi,health,Moderate risk of child undernutrition,25.5,medium
+851,East ,NCT of Delhi,health,Moderate growth challenges observed,35.2,medium
+852,East ,NCT of Delhi,health,Moderate risk of child undernutrition,29.9,medium
+853,New Delhi ,NCT of Delhi,health,Moderate growth challenges observed,27.4,medium
+854,New Delhi ,NCT of Delhi,health,Moderate risk of child undernutrition,20.7,medium
+855,North ,NCT of Delhi,health,Moderate growth challenges observed,25.0,medium
+856,North ,NCT of Delhi,health,Mild undernutrition concerns,17.4,low
+857,North East ,NCT of Delhi,health,Moderate growth challenges observed,38.7,medium
+858,North East ,NCT of Delhi,health,Moderate risk of child undernutrition,21.8,medium
+859,North West ,NCT of Delhi,health,Moderate growth challenges observed,26.9,medium
+860,North West ,NCT of Delhi,health,Moderate risk of child undernutrition,22.8,medium
+861,Shahdara ,NCT of Delhi,health,Moderate growth challenges observed,32.9,medium
+862,Shahdara ,NCT of Delhi,health,Moderate risk of child undernutrition,30.2,medium
+863,South ,NCT of Delhi,health,Moderate growth challenges observed,33.4,medium
+864,South ,NCT of Delhi,health,Mild undernutrition concerns,18.9,low
+865,South East ,NCT of Delhi,health,Moderate growth challenges observed,21.7,medium
+866,South East ,NCT of Delhi,health,Moderate risk of child undernutrition,20.4,medium
+867,South West ,NCT of Delhi,health,Moderate growth challenges observed,27.1,medium
+868,South West ,NCT of Delhi,health,Mild undernutrition concerns,16.8,low
+869,West ,NCT of Delhi,health,Moderate growth challenges observed,36.1,medium
+870,West ,NCT of Delhi,health,Mild undernutrition concerns,19.0,low
+871,Bargarh ,Odisha,health,Moderate growth challenges observed,38.9,medium
+872,Bargarh ,Odisha,health,Moderate risk of child undernutrition,30.0,medium
+873,Jharsuguda ,Odisha,health,Moderate growth challenges observed,27.1,medium
+874,Jharsuguda ,Odisha,health,Moderate risk of child undernutrition,26.9,medium
+875,Sambalpur ,Odisha,health,Severe growth impairment in children,40.7,high
+876,Sambalpur ,Odisha,health,Moderate risk of child undernutrition,36.3,medium
+877,Debagarh ,Odisha,health,Moderate growth challenges observed,28.4,medium
+878,Debagarh ,Odisha,health,Moderate risk of child undernutrition,34.3,medium
+879,Sundargarh ,Odisha,health,Moderate growth challenges observed,32.9,medium
+880,Sundargarh ,Odisha,health,Moderate risk of child undernutrition,34.7,medium
+881,Kendujhar ,Odisha,health,Moderate growth challenges observed,36.2,medium
+882,Kendujhar ,Odisha,health,Moderate risk of child undernutrition,37.1,medium
+883,Mayurbhanj ,Odisha,health,Moderate growth challenges observed,36.7,medium
+884,Mayurbhanj ,Odisha,health,Severe child undernutrition detected,45.9,high
+885,Baleshwar ,Odisha,health,Moderate growth challenges observed,24.4,medium
+886,Baleshwar ,Odisha,health,Moderate risk of child undernutrition,22.6,medium
+887,Bhadrak ,Odisha,health,Moderate growth challenges observed,32.3,medium
+888,Bhadrak ,Odisha,health,Moderate risk of child undernutrition,28.9,medium
+889,Kendrapara ,Odisha,health,Moderate growth challenges observed,28.6,medium
+890,Kendrapara ,Odisha,health,Mild undernutrition concerns,17.9,low
+891,Jagatsinghapur ,Odisha,health,Minor growth concerns in children,13.2,low
+892,Jagatsinghapur ,Odisha,health,Mild undernutrition concerns,11.0,low
+893,Cuttack ,Odisha,health,Moderate growth challenges observed,20.4,medium
+894,Cuttack ,Odisha,health,Mild undernutrition concerns,18.9,low
+895,Jajapur ,Odisha,health,Moderate growth challenges observed,25.5,medium
+896,Jajapur ,Odisha,health,Moderate risk of child undernutrition,21.8,medium
+897,Dhenkanal ,Odisha,health,Moderate growth challenges observed,33.3,medium
+898,Dhenkanal ,Odisha,health,Moderate risk of child undernutrition,30.0,medium
+899,Anugul ,Odisha,health,Moderate growth challenges observed,28.1,medium
+900,Anugul ,Odisha,health,Moderate risk of child undernutrition,30.5,medium
+901,Nayagarh ,Odisha,health,Minor growth concerns in children,20.0,low
+902,Nayagarh ,Odisha,health,Moderate risk of child undernutrition,20.2,medium
+903,Khordha ,Odisha,health,Minor growth concerns in children,17.1,low
+904,Khordha ,Odisha,health,Mild undernutrition concerns,16.9,low
+905,Puri ,Odisha,health,Minor growth concerns in children,13.8,low
+906,Puri ,Odisha,health,Mild undernutrition concerns,11.3,low
+907,Ganjam ,Odisha,health,Moderate growth challenges observed,23.9,medium
+908,Ganjam ,Odisha,health,Mild undernutrition concerns,18.9,low
+909,Gajapati ,Odisha,health,Severe growth impairment in children,43.4,high
+910,Gajapati ,Odisha,health,Moderate risk of child undernutrition,34.3,medium
+911,Kandhamal ,Odisha,health,Moderate growth challenges observed,34.2,medium
+912,Kandhamal ,Odisha,health,Moderate risk of child undernutrition,35.2,medium
+913,Baudh ,Odisha,health,Moderate growth challenges observed,37.0,medium
+914,Baudh ,Odisha,health,Moderate risk of child undernutrition,38.6,medium
+915,Subarnapur ,Odisha,health,Moderate growth challenges observed,29.6,medium
+916,Subarnapur ,Odisha,health,Moderate risk of child undernutrition,34.5,medium
+917,Balangir ,Odisha,health,Moderate growth challenges observed,32.7,medium
+918,Balangir ,Odisha,health,Moderate risk of child undernutrition,37.6,medium
+919,Nuapada ,Odisha,health,Severe growth impairment in children,43.1,high
+920,Nuapada ,Odisha,health,Moderate risk of child undernutrition,38.0,medium
+921,Kalahandi ,Odisha,health,Moderate growth challenges observed,33.0,medium
+922,Kalahandi ,Odisha,health,Moderate risk of child undernutrition,33.6,medium
+923,Rayagada ,Odisha,health,Severe growth impairment in children,43.6,high
+924,Rayagada ,Odisha,health,Moderate risk of child undernutrition,39.8,medium
+925,Nabarangapur ,Odisha,health,Severe growth impairment in children,44.1,high
+926,Nabarangapur ,Odisha,health,Severe child undernutrition detected,46.6,high
+927,Koraput ,Odisha,health,Severe growth impairment in children,43.1,high
+928,Koraput ,Odisha,health,Moderate risk of child undernutrition,33.5,medium
+929,Malkangiri ,Odisha,health,Severe growth impairment in children,44.3,high
+930,Malkangiri ,Odisha,health,Severe child undernutrition detected,41.6,high
+931,Yanam ,Puducherry,health,Moderate growth challenges observed,25.0,medium
+932,Yanam ,Puducherry,health,Mild undernutrition concerns,18.7,low
+933,Puducherry ,Puducherry,health,Minor growth concerns in children,17.0,low
+934,Puducherry ,Puducherry,health,Mild undernutrition concerns,13.1,low
+935,Mahe ,Puducherry,health,Severe growth impairment in children,48.2,high
+936,Mahe ,Puducherry,health,Moderate risk of child undernutrition,32.6,medium
+937,Karaikal ,Puducherry,health,Moderate growth challenges observed,25.5,medium
+938,Karaikal ,Puducherry,health,Mild undernutrition concerns,19.7,low
+939,Kapurthala ,Punjab,health,Moderate growth challenges observed,24.6,medium
+940,Kapurthala ,Punjab,health,Mild undernutrition concerns,19.2,low
+941,Jalandhar ,Punjab,health,Moderate growth challenges observed,24.8,medium
+942,Jalandhar ,Punjab,health,Mild undernutrition concerns,16.7,low
+943,Hoshiarpur ,Punjab,health,Minor growth concerns in children,19.3,low
+944,Hoshiarpur ,Punjab,health,Mild undernutrition concerns,12.4,low
+945,Shahid Bhagat Singh Nagar ,Punjab,health,Minor growth concerns in children,17.9,low
+946,Shahid Bhagat Singh Nagar ,Punjab,health,Mild undernutrition concerns,11.2,low
+947,Fatehgarh Sahib ,Punjab,health,Moderate growth challenges observed,30.0,medium
+948,Fatehgarh Sahib ,Punjab,health,Mild undernutrition concerns,18.2,low
+949,Ludhiana ,Punjab,health,Moderate growth challenges observed,22.1,medium
+950,Ludhiana ,Punjab,health,Mild undernutrition concerns,12.4,low
+951,Moga ,Punjab,health,Moderate growth challenges observed,22.0,medium
+952,Moga ,Punjab,health,Mild undernutrition concerns,16.8,low
+953,Muktsar ,Punjab,health,Moderate growth challenges observed,35.0,medium
+954,Muktsar ,Punjab,health,Moderate risk of child undernutrition,30.7,medium
+955,Faridkot ,Punjab,health,Moderate growth challenges observed,28.1,medium
+956,Faridkot ,Punjab,health,Moderate risk of child undernutrition,20.7,medium
+957,Bathinda ,Punjab,health,Moderate growth challenges observed,23.0,medium
+958,Bathinda ,Punjab,health,Moderate risk of child undernutrition,23.8,medium
+959,Mansa ,Punjab,health,Moderate growth challenges observed,36.6,medium
+960,Mansa ,Punjab,health,Moderate risk of child undernutrition,22.7,medium
+961,Patiala ,Punjab,health,Moderate growth challenges observed,20.3,medium
+962,Patiala ,Punjab,health,Mild undernutrition concerns,16.9,low
+963,Amritsar ,Punjab,health,Minor growth concerns in children,19.4,low
+964,Amritsar ,Punjab,health,Mild undernutrition concerns,11.2,low
+965,Tarn Taran ,Punjab,health,Moderate growth challenges observed,23.8,medium
+966,Tarn Taran ,Punjab,health,Mild undernutrition concerns,14.4,low
+967,Rupnagar ,Punjab,health,Minor growth concerns in children,15.1,low
+968,Rupnagar ,Punjab,health,Mild undernutrition concerns,15.3,low
+969,Sahibzada Ajit Singh Nagar ,Punjab,health,Moderate growth challenges observed,26.2,medium
+970,Sahibzada Ajit Singh Nagar ,Punjab,health,Moderate risk of child undernutrition,23.0,medium
+971,Sangrur ,Punjab,health,Moderate growth challenges observed,23.4,medium
+972,Sangrur ,Punjab,health,Mild undernutrition concerns,18.1,low
+973,Barnala ,Punjab,health,Moderate growth challenges observed,33.8,medium
+974,Barnala ,Punjab,health,Mild undernutrition concerns,16.5,low
+975,Fazilka ,Punjab,health,Moderate growth challenges observed,35.9,medium
+976,Fazilka ,Punjab,health,Moderate risk of child undernutrition,20.2,medium
+977,Firozpur ,Punjab,health,Moderate growth challenges observed,30.0,medium
+978,Firozpur ,Punjab,health,Moderate risk of child undernutrition,22.0,medium
+979,Gurdaspur ,Punjab,health,Moderate growth challenges observed,25.1,medium
+980,Gurdaspur ,Punjab,health,Mild undernutrition concerns,15.3,low
+981,Pathankot ,Punjab,health,Moderate growth challenges observed,22.1,medium
+982,Pathankot ,Punjab,health,Mild undernutrition concerns,10.8,low
+983,Ganganagar ,Rajasthan,health,Moderate growth challenges observed,24.5,medium
+984,Ganganagar ,Rajasthan,health,Moderate risk of child undernutrition,26.1,medium
+985,Hanumangarh ,Rajasthan,health,Moderate growth challenges observed,24.2,medium
+986,Hanumangarh ,Rajasthan,health,Moderate risk of child undernutrition,21.3,medium
+987,Bikaner ,Rajasthan,health,Moderate growth challenges observed,22.8,medium
+988,Bikaner ,Rajasthan,health,Moderate risk of child undernutrition,28.5,medium
+989,Churu ,Rajasthan,health,Moderate growth challenges observed,27.1,medium
+990,Churu ,Rajasthan,health,Moderate risk of child undernutrition,23.4,medium
+991,Jhunjhunun ,Rajasthan,health,Moderate growth challenges observed,20.9,medium
+992,Jhunjhunun ,Rajasthan,health,Mild undernutrition concerns,19.6,low
+993,Alwar ,Rajasthan,health,Moderate growth challenges observed,33.9,medium
+994,Alwar ,Rajasthan,health,Moderate risk of child undernutrition,24.0,medium
+995,Bharatpur ,Rajasthan,health,Severe growth impairment in children,40.3,high
+996,Bharatpur ,Rajasthan,health,Moderate risk of child undernutrition,29.1,medium
+997,Dhaulpur ,Rajasthan,health,Severe growth impairment in children,45.7,high
+998,Dhaulpur ,Rajasthan,health,Moderate risk of child undernutrition,31.3,medium
+999,Karauli ,Rajasthan,health,Moderate growth challenges observed,37.6,medium
+1000,Karauli ,Rajasthan,health,Moderate risk of child undernutrition,37.3,medium
+1001,Sawai Madhopur ,Rajasthan,health,Moderate growth challenges observed,26.9,medium
+1002,Sawai Madhopur ,Rajasthan,health,Moderate risk of child undernutrition,24.2,medium
+1003,Dausa ,Rajasthan,health,Moderate growth challenges observed,37.7,medium
+1004,Dausa ,Rajasthan,health,Moderate risk of child undernutrition,33.5,medium
+1005,Jaipur ,Rajasthan,health,Moderate growth challenges observed,25.0,medium
+1006,Jaipur ,Rajasthan,health,Moderate risk of child undernutrition,20.8,medium
+1007,Sikar ,Rajasthan,health,Moderate growth challenges observed,23.1,medium
+1008,Sikar ,Rajasthan,health,Mild undernutrition concerns,18.3,low
+1009,Nagaur ,Rajasthan,health,Moderate growth challenges observed,31.5,medium
+1010,Nagaur ,Rajasthan,health,Moderate risk of child undernutrition,26.2,medium
+1011,Jodhpur ,Rajasthan,health,Moderate growth challenges observed,32.6,medium
+1012,Jodhpur ,Rajasthan,health,Moderate risk of child undernutrition,25.4,medium
+1013,Jaisalmer ,Rajasthan,health,Moderate growth challenges observed,25.5,medium
+1014,Jaisalmer ,Rajasthan,health,Moderate risk of child undernutrition,31.7,medium
+1015,Barmer ,Rajasthan,health,Moderate growth challenges observed,39.1,medium
+1016,Barmer ,Rajasthan,health,Moderate risk of child undernutrition,31.7,medium
+1017,Jalor ,Rajasthan,health,Severe growth impairment in children,44.3,high
+1018,Jalor ,Rajasthan,health,Moderate risk of child undernutrition,36.5,medium
+1019,Sirohi ,Rajasthan,health,Moderate growth challenges observed,30.7,medium
+1020,Sirohi ,Rajasthan,health,Moderate risk of child undernutrition,31.2,medium
+1021,Pali ,Rajasthan,health,Moderate growth challenges observed,35.9,medium
+1022,Pali ,Rajasthan,health,Moderate risk of child undernutrition,35.9,medium
+1023,Ajmer ,Rajasthan,health,Moderate growth challenges observed,22.3,medium
+1024,Ajmer ,Rajasthan,health,Moderate risk of child undernutrition,23.1,medium
+1025,Tonk ,Rajasthan,health,Moderate growth challenges observed,33.1,medium
+1026,Tonk ,Rajasthan,health,Moderate risk of child undernutrition,28.2,medium
+1027,Bundi ,Rajasthan,health,Moderate growth challenges observed,30.0,medium
+1028,Bundi ,Rajasthan,health,Moderate risk of child undernutrition,29.1,medium
+1029,Bhilwara ,Rajasthan,health,Moderate growth challenges observed,22.6,medium
+1030,Bhilwara ,Rajasthan,health,Moderate risk of child undernutrition,23.5,medium
+1031,Rajsamand ,Rajasthan,health,Moderate growth challenges observed,30.3,medium
+1032,Rajsamand ,Rajasthan,health,Moderate risk of child undernutrition,23.7,medium
+1033,Dungarpur ,Rajasthan,health,Moderate growth challenges observed,31.4,medium
+1034,Dungarpur ,Rajasthan,health,Moderate risk of child undernutrition,25.9,medium
+1035,Banswara ,Rajasthan,health,Severe growth impairment in children,44.6,high
+1036,Banswara ,Rajasthan,health,Moderate risk of child undernutrition,38.7,medium
+1037,Chittaurgarh ,Rajasthan,health,Moderate growth challenges observed,31.4,medium
+1038,Chittaurgarh ,Rajasthan,health,Moderate risk of child undernutrition,25.9,medium
+1039,Kota ,Rajasthan,health,Moderate growth challenges observed,29.5,medium
+1040,Kota ,Rajasthan,health,Moderate risk of child undernutrition,26.4,medium
+1041,Baran ,Rajasthan,health,Severe growth impairment in children,46.0,high
+1042,Baran ,Rajasthan,health,Severe child undernutrition detected,40.2,high
+1043,Jhalawar ,Rajasthan,health,Moderate growth challenges observed,34.0,medium
+1044,Jhalawar ,Rajasthan,health,Moderate risk of child undernutrition,38.1,medium
+1045,Udaipur ,Rajasthan,health,Moderate growth challenges observed,34.0,medium
+1046,Udaipur ,Rajasthan,health,Moderate risk of child undernutrition,26.6,medium
+1047,Pratapgarh ,Rajasthan,health,Moderate growth challenges observed,29.0,medium
+1048,Pratapgarh ,Rajasthan,health,Moderate risk of child undernutrition,31.8,medium
+1049,North  District ,Sikkim,health,Moderate growth challenges observed,31.8,medium
+1050,North  District ,Sikkim,health,Mild undernutrition concerns,15.3,low
+1051,West District ,Sikkim,health,Moderate growth challenges observed,25.2,medium
+1052,West District ,Sikkim,health,Mild undernutrition concerns,19.3,low
+1053,South District ,Sikkim,health,Moderate growth challenges observed,24.8,medium
+1054,South District ,Sikkim,health,Mild undernutrition concerns,7.2,low
+1055,East District ,Sikkim,health,Minor growth concerns in children,17.8,low
+1056,East District ,Sikkim,health,Mild undernutrition concerns,13.0,low
+1057,Thiruvallur ,Tamil Nadu,health,Minor growth concerns in children,18.1,low
+1058,Thiruvallur ,Tamil Nadu,health,Moderate risk of child undernutrition,20.6,medium
+1059,Chennai ,Tamil Nadu,health,Moderate growth challenges observed,20.4,medium
+1060,Chennai ,Tamil Nadu,health,Moderate risk of child undernutrition,21.9,medium
+1061,Kancheepuram ,Tamil Nadu,health,Moderate growth challenges observed,20.6,medium
+1062,Kancheepuram ,Tamil Nadu,health,Mild undernutrition concerns,19.8,low
+1063,Vellore ,Tamil Nadu,health,Moderate growth challenges observed,29.8,medium
+1064,Vellore ,Tamil Nadu,health,Mild undernutrition concerns,19.7,low
+1065,Tiruvannamalai ,Tamil Nadu,health,Moderate growth challenges observed,30.6,medium
+1066,Tiruvannamalai ,Tamil Nadu,health,Moderate risk of child undernutrition,25.0,medium
+1067,Viluppuram ,Tamil Nadu,health,Moderate growth challenges observed,23.9,medium
+1068,Viluppuram ,Tamil Nadu,health,Moderate risk of child undernutrition,20.5,medium
+1069,Salem ,Tamil Nadu,health,Moderate growth challenges observed,23.6,medium
+1070,Salem ,Tamil Nadu,health,Moderate risk of child undernutrition,20.8,medium
+1071,Namakkal ,Tamil Nadu,health,Moderate growth challenges observed,25.2,medium
+1072,Namakkal ,Tamil Nadu,health,Mild undernutrition concerns,15.7,low
+1073,Erode ,Tamil Nadu,health,Minor growth concerns in children,19.4,low
+1074,Erode ,Tamil Nadu,health,Moderate risk of child undernutrition,26.9,medium
+1075,The Nilgiris ,Tamil Nadu,health,Moderate growth challenges observed,26.7,medium
+1076,The Nilgiris ,Tamil Nadu,health,Moderate risk of child undernutrition,23.2,medium
+1077,Dindigul ,Tamil Nadu,health,Moderate growth challenges observed,27.1,medium
+1078,Dindigul ,Tamil Nadu,health,Moderate risk of child undernutrition,28.4,medium
+1079,Karur ,Tamil Nadu,health,Moderate growth challenges observed,33.6,medium
+1080,Karur ,Tamil Nadu,health,Moderate risk of child undernutrition,36.3,medium
+1081,Tiruchirappalli ,Tamil Nadu,health,Moderate growth challenges observed,27.6,medium
+1082,Tiruchirappalli ,Tamil Nadu,health,Moderate risk of child undernutrition,27.4,medium
+1083,Perambalur ,Tamil Nadu,health,Moderate growth challenges observed,29.1,medium
+1084,Perambalur ,Tamil Nadu,health,Moderate risk of child undernutrition,22.3,medium
+1085,Ariyalur ,Tamil Nadu,health,Moderate growth challenges observed,25.3,medium
+1086,Ariyalur ,Tamil Nadu,health,Moderate risk of child undernutrition,20.1,medium
+1087,Cuddalore ,Tamil Nadu,health,Moderate growth challenges observed,20.2,medium
+1088,Cuddalore ,Tamil Nadu,health,Mild undernutrition concerns,18.0,low
+1089,Nagapattinam ,Tamil Nadu,health,Moderate growth challenges observed,32.3,medium
+1090,Nagapattinam ,Tamil Nadu,health,Moderate risk of child undernutrition,24.3,medium
+1091,Thiruvarur ,Tamil Nadu,health,Minor growth concerns in children,19.8,low
+1092,Thiruvarur ,Tamil Nadu,health,Moderate risk of child undernutrition,21.5,medium
+1093,Thanjavur ,Tamil Nadu,health,Minor growth concerns in children,19.6,low
+1094,Thanjavur ,Tamil Nadu,health,Moderate risk of child undernutrition,21.9,medium
+1095,Pudukkottai ,Tamil Nadu,health,Moderate growth challenges observed,32.2,medium
+1096,Pudukkottai ,Tamil Nadu,health,Moderate risk of child undernutrition,21.6,medium
+1097,Sivaganga ,Tamil Nadu,health,Moderate growth challenges observed,27.6,medium
+1098,Sivaganga ,Tamil Nadu,health,Moderate risk of child undernutrition,28.4,medium
+1099,Madurai ,Tamil Nadu,health,Moderate growth challenges observed,32.4,medium
+1100,Madurai ,Tamil Nadu,health,Moderate risk of child undernutrition,21.5,medium
+1101,Theni ,Tamil Nadu,health,Moderate growth challenges observed,20.2,medium
+1102,Theni ,Tamil Nadu,health,Mild undernutrition concerns,18.8,low
+1103,Virudhunagar ,Tamil Nadu,health,Moderate growth challenges observed,29.2,medium
+1104,Virudhunagar ,Tamil Nadu,health,Moderate risk of child undernutrition,23.7,medium
+1105,Ramanathapuram ,Tamil Nadu,health,Moderate growth challenges observed,26.4,medium
+1106,Ramanathapuram ,Tamil Nadu,health,Moderate risk of child undernutrition,21.6,medium
+1107,Thoothukkudi ,Tamil Nadu,health,Moderate growth challenges observed,20.3,medium
+1108,Thoothukkudi ,Tamil Nadu,health,Moderate risk of child undernutrition,21.0,medium
+1109,Tirunelveli ,Tamil Nadu,health,Moderate growth challenges observed,29.4,medium
+1110,Tirunelveli ,Tamil Nadu,health,Moderate risk of child undernutrition,22.7,medium
+1111,Kanniyakumari ,Tamil Nadu,health,Minor growth concerns in children,17.3,low
+1112,Kanniyakumari ,Tamil Nadu,health,Mild undernutrition concerns,14.5,low
+1113,Dharmapuri ,Tamil Nadu,health,Moderate growth challenges observed,28.7,medium
+1114,Dharmapuri ,Tamil Nadu,health,Moderate risk of child undernutrition,23.2,medium
+1115,Krishnagiri ,Tamil Nadu,health,Moderate growth challenges observed,29.0,medium
+1116,Krishnagiri ,Tamil Nadu,health,Mild undernutrition concerns,19.3,low
+1117,Coimbatore ,Tamil Nadu,health,Moderate growth challenges observed,23.0,medium
+1118,Coimbatore ,Tamil Nadu,health,Mild undernutrition concerns,18.5,low
+1119,Tiruppur ,Tamil Nadu,health,Moderate growth challenges observed,21.5,medium
+1120,Tiruppur ,Tamil Nadu,health,Moderate risk of child undernutrition,23.1,medium
+1121,Adilabad ,Telangana,health,Severe growth impairment in children,45.7,high
+1122,Adilabad ,Telangana,health,Severe child undernutrition detected,52.0,high
+1123,Bhadradri Kothagudem ,Telangana,health,Moderate growth challenges observed,28.4,medium
+1124,Bhadradri Kothagudem ,Telangana,health,Moderate risk of child undernutrition,25.3,medium
+1125,Hyderabad ,Telangana,health,Moderate growth challenges observed,30.4,medium
+1126,Hyderabad ,Telangana,health,Mild undernutrition concerns,18.9,low
+1127,Jagitial ,Telangana,health,Moderate growth challenges observed,29.9,medium
+1128,Jagitial ,Telangana,health,Moderate risk of child undernutrition,32.3,medium
+1129,Jangoan ,Telangana,health,Moderate growth challenges observed,33.4,medium
+1130,Jangoan ,Telangana,health,Moderate risk of child undernutrition,30.9,medium
+1131,Jayashankar Bhupalapally ,Telangana,health,Moderate growth challenges observed,32.5,medium
+1132,Jayashankar Bhupalapally ,Telangana,health,Moderate risk of child undernutrition,36.7,medium
+1133,Jogulamba Gadwal ,Telangana,health,Severe growth impairment in children,49.7,high
+1134,Jogulamba Gadwal ,Telangana,health,Severe child undernutrition detected,41.7,high
+1135,Kamareddy ,Telangana,health,Moderate growth challenges observed,33.4,medium
+1136,Kamareddy ,Telangana,health,Severe child undernutrition detected,43.9,high
+1137,Karimnagar ,Telangana,health,Moderate growth challenges observed,30.3,medium
+1138,Karimnagar ,Telangana,health,Moderate risk of child undernutrition,27.5,medium
+1139,Khammam ,Telangana,health,Moderate growth challenges observed,22.2,medium
+1140,Khammam ,Telangana,health,Moderate risk of child undernutrition,26.2,medium
+1141,Komaram Bheem Asifabad ,Telangana,health,Moderate growth challenges observed,38.1,medium
+1142,Komaram Bheem Asifabad ,Telangana,health,Severe child undernutrition detected,41.1,high
+1143,Mahabubabad ,Telangana,health,Moderate growth challenges observed,33.0,medium
+1144,Mahabubabad ,Telangana,health,Moderate risk of child undernutrition,26.3,medium
+1145,Mahabubnagar ,Telangana,health,Severe growth impairment in children,42.6,high
+1146,Mahabubnagar ,Telangana,health,Moderate risk of child undernutrition,33.0,medium
+1147,Mancherial ,Telangana,health,Moderate growth challenges observed,25.9,medium
+1148,Mancherial ,Telangana,health,Moderate risk of child undernutrition,27.4,medium
+1149,Medak ,Telangana,health,Moderate growth challenges observed,36.4,medium
+1150,Medak ,Telangana,health,Severe child undernutrition detected,42.0,high
+1151,Medchal-Malkajgiri ,Telangana,health,Moderate growth challenges observed,33.4,medium
+1152,Medchal-Malkajgiri ,Telangana,health,Moderate risk of child undernutrition,25.0,medium
+1153,Nagarkurnool ,Telangana,health,Moderate growth challenges observed,35.1,medium
+1154,Nagarkurnool ,Telangana,health,Moderate risk of child undernutrition,30.9,medium
+1155,Nalgonda ,Telangana,health,Moderate growth challenges observed,31.7,medium
+1156,Nalgonda ,Telangana,health,Moderate risk of child undernutrition,28.0,medium
+1157,Nirmal ,Telangana,health,Moderate growth challenges observed,31.7,medium
+1158,Nirmal ,Telangana,health,Moderate risk of child undernutrition,33.4,medium
+1159,Nizamabad ,Telangana,health,Moderate growth challenges observed,30.5,medium
+1160,Nizamabad ,Telangana,health,Moderate risk of child undernutrition,38.4,medium
+1161,Peddapalli ,Telangana,health,Moderate growth challenges observed,27.5,medium
+1162,Peddapalli ,Telangana,health,Moderate risk of child undernutrition,33.1,medium
+1163,Rajanna Sircilla ,Telangana,health,Moderate growth challenges observed,22.4,medium
+1164,Rajanna Sircilla ,Telangana,health,Moderate risk of child undernutrition,26.1,medium
+1165,Ranga Reddy ,Telangana,health,Moderate growth challenges observed,37.8,medium
+1166,Ranga Reddy ,Telangana,health,Moderate risk of child undernutrition,29.5,medium
+1167,Sangareddy ,Telangana,health,Moderate growth challenges observed,32.9,medium
+1168,Sangareddy ,Telangana,health,Moderate risk of child undernutrition,35.1,medium
+1169,Siddipet ,Telangana,health,Moderate growth challenges observed,28.1,medium
+1170,Siddipet ,Telangana,health,Moderate risk of child undernutrition,29.6,medium
+1171,Suryapet ,Telangana,health,Moderate growth challenges observed,29.1,medium
+1172,Suryapet ,Telangana,health,Moderate risk of child undernutrition,30.1,medium
+1173,Vikarabad ,Telangana,health,Moderate growth challenges observed,32.1,medium
+1174,Vikarabad ,Telangana,health,Moderate risk of child undernutrition,37.1,medium
+1175,Wanaparthy ,Telangana,health,Severe growth impairment in children,40.4,high
+1176,Wanaparthy ,Telangana,health,Moderate risk of child undernutrition,33.2,medium
+1177,Warangal Rural ,Telangana,health,Moderate growth challenges observed,36.1,medium
+1178,Warangal Rural ,Telangana,health,Moderate risk of child undernutrition,37.9,medium
+1179,Warangal Urban ,Telangana,health,Moderate growth challenges observed,29.5,medium
+1180,Warangal Urban ,Telangana,health,Moderate risk of child undernutrition,36.0,medium
+1181,Yadadri Bhuvanagiri ,Telangana,health,Moderate growth challenges observed,38.3,medium
+1182,Yadadri Bhuvanagiri ,Telangana,health,Moderate risk of child undernutrition,27.2,medium
+1183,Dhalai ,Tripura,health,Severe growth impairment in children,45.7,high
+1184,Dhalai ,Tripura,health,Moderate risk of child undernutrition,27.6,medium
+1185,Gomati ,Tripura,health,Moderate growth challenges observed,22.7,medium
+1186,Gomati ,Tripura,health,Moderate risk of child undernutrition,29.0,medium
+1187,Khowai ,Tripura,health,Severe growth impairment in children,47.0,high
+1188,Khowai ,Tripura,health,Moderate risk of child undernutrition,24.7,medium
+1189,North Tripura ,Tripura,health,Moderate growth challenges observed,26.2,medium
+1190,North Tripura ,Tripura,health,Moderate risk of child undernutrition,32.2,medium
+1191,Sepahijala ,Tripura,health,Moderate growth challenges observed,34.5,medium
+1192,Sepahijala ,Tripura,health,Moderate risk of child undernutrition,21.0,medium
+1193,South Tripura ,Tripura,health,Moderate growth challenges observed,25.5,medium
+1194,South Tripura ,Tripura,health,Moderate risk of child undernutrition,21.6,medium
+1195,Unakoti ,Tripura,health,Moderate growth challenges observed,31.8,medium
+1196,Unakoti ,Tripura,health,Moderate risk of child undernutrition,32.0,medium
+1197,West Tripura ,Tripura,health,Moderate growth challenges observed,30.3,medium
+1198,West Tripura ,Tripura,health,Moderate risk of child undernutrition,21.2,medium
+1199,Saharanpur ,Uttar Pradesh,health,Moderate growth challenges observed,28.8,medium
+1200,Saharanpur ,Uttar Pradesh,health,Moderate risk of child undernutrition,26.7,medium
+1201,Bijnor ,Uttar Pradesh,health,Moderate growth challenges observed,36.2,medium
+1202,Bijnor ,Uttar Pradesh,health,Moderate risk of child undernutrition,21.9,medium
+1203,Rampur ,Uttar Pradesh,health,Severe growth impairment in children,40.4,high
+1204,Rampur ,Uttar Pradesh,health,Moderate risk of child undernutrition,32.1,medium
+1205,Jyotiba Phule Nagar ,Uttar Pradesh,health,Severe growth impairment in children,42.2,high
+1206,Jyotiba Phule Nagar ,Uttar Pradesh,health,Moderate risk of child undernutrition,35.4,medium
+1207,Meerut ,Uttar Pradesh,health,Moderate growth challenges observed,32.1,medium
+1208,Meerut ,Uttar Pradesh,health,Moderate risk of child undernutrition,23.7,medium
+1209,Baghpat ,Uttar Pradesh,health,Moderate growth challenges observed,25.5,medium
+1210,Baghpat ,Uttar Pradesh,health,Moderate risk of child undernutrition,26.0,medium
+1211,Gautam Buddha Nagar ,Uttar Pradesh,health,Moderate growth challenges observed,25.5,medium
+1212,Gautam Buddha Nagar ,Uttar Pradesh,health,Moderate risk of child undernutrition,21.9,medium
+1213,Bulandshahr ,Uttar Pradesh,health,Moderate growth challenges observed,37.6,medium
+1214,Bulandshahr ,Uttar Pradesh,health,Moderate risk of child undernutrition,26.5,medium
+1215,Aligarh ,Uttar Pradesh,health,Moderate growth challenges observed,35.0,medium
+1216,Aligarh ,Uttar Pradesh,health,Moderate risk of child undernutrition,26.3,medium
+1217,Mahamaya Nagar ,Uttar Pradesh,health,Moderate growth challenges observed,39.1,medium
+1218,Mahamaya Nagar ,Uttar Pradesh,health,Moderate risk of child undernutrition,24.5,medium
+1219,Mathura ,Uttar Pradesh,health,Moderate growth challenges observed,31.6,medium
+1220,Mathura ,Uttar Pradesh,health,Moderate risk of child undernutrition,21.3,medium
+1221,Agra ,Uttar Pradesh,health,Moderate growth challenges observed,35.9,medium
+1222,Agra ,Uttar Pradesh,health,Moderate risk of child undernutrition,26.2,medium
+1223,Firozabad ,Uttar Pradesh,health,Severe growth impairment in children,46.9,high
+1224,Firozabad ,Uttar Pradesh,health,Moderate risk of child undernutrition,25.6,medium
+1225,Mainpuri ,Uttar Pradesh,health,Severe growth impairment in children,44.3,high
+1226,Mainpuri ,Uttar Pradesh,health,Moderate risk of child undernutrition,33.6,medium
+1227,Bareilly ,Uttar Pradesh,health,Severe growth impairment in children,45.9,high
+1228,Bareilly ,Uttar Pradesh,health,Moderate risk of child undernutrition,35.2,medium
+1229,Pilibhit ,Uttar Pradesh,health,Moderate growth challenges observed,38.9,medium
+1230,Pilibhit ,Uttar Pradesh,health,Moderate risk of child undernutrition,39.4,medium
+1231,Shahjahanpur ,Uttar Pradesh,health,Severe growth impairment in children,44.5,high
+1232,Shahjahanpur ,Uttar Pradesh,health,Moderate risk of child undernutrition,34.7,medium
+1233,Kheri ,Uttar Pradesh,health,Severe growth impairment in children,47.6,high
+1234,Kheri ,Uttar Pradesh,health,Moderate risk of child undernutrition,36.3,medium
+1235,Sitapur ,Uttar Pradesh,health,Severe growth impairment in children,47.8,high
+1236,Sitapur ,Uttar Pradesh,health,Moderate risk of child undernutrition,37.9,medium
+1237,Hardoi ,Uttar Pradesh,health,Severe growth impairment in children,44.5,high
+1238,Hardoi ,Uttar Pradesh,health,Moderate risk of child undernutrition,33.0,medium
+1239,Unnao ,Uttar Pradesh,health,Moderate growth challenges observed,39.2,medium
+1240,Unnao ,Uttar Pradesh,health,Moderate risk of child undernutrition,29.3,medium
+1241,Lucknow ,Uttar Pradesh,health,Moderate growth challenges observed,32.1,medium
+1242,Lucknow ,Uttar Pradesh,health,Moderate risk of child undernutrition,25.5,medium
+1243,Farrukhabad ,Uttar Pradesh,health,Severe growth impairment in children,47.8,high
+1244,Farrukhabad ,Uttar Pradesh,health,Moderate risk of child undernutrition,31.1,medium
+1245,Kannauj ,Uttar Pradesh,health,Severe growth impairment in children,43.0,high
+1246,Kannauj ,Uttar Pradesh,health,Moderate risk of child undernutrition,33.5,medium
+1247,Etawah ,Uttar Pradesh,health,Moderate growth challenges observed,38.8,medium
+1248,Etawah ,Uttar Pradesh,health,Moderate risk of child undernutrition,24.3,medium
+1249,Auraiya ,Uttar Pradesh,health,Moderate growth challenges observed,39.7,medium
+1250,Auraiya ,Uttar Pradesh,health,Moderate risk of child undernutrition,32.6,medium
+1251,Kanpur Dehat ,Uttar Pradesh,health,Severe growth impairment in children,44.1,high
+1252,Kanpur Dehat ,Uttar Pradesh,health,Moderate risk of child undernutrition,32.8,medium
+1253,Kanpur Nagar ,Uttar Pradesh,health,Moderate growth challenges observed,34.6,medium
+1254,Kanpur Nagar ,Uttar Pradesh,health,Moderate risk of child undernutrition,27.8,medium
+1255,Jalaun ,Uttar Pradesh,health,Severe growth impairment in children,45.1,high
+1256,Jalaun ,Uttar Pradesh,health,Moderate risk of child undernutrition,36.1,medium
+1257,Jhansi ,Uttar Pradesh,health,Severe growth impairment in children,40.9,high
+1258,Jhansi ,Uttar Pradesh,health,Moderate risk of child undernutrition,39.3,medium
+1259,Lalitpur ,Uttar Pradesh,health,Severe growth impairment in children,46.6,high
+1260,Lalitpur ,Uttar Pradesh,health,Moderate risk of child undernutrition,34.8,medium
+1261,Hamirpur ,Uttar Pradesh,health,Severe growth impairment in children,48.0,high
+1262,Hamirpur ,Uttar Pradesh,health,Moderate risk of child undernutrition,36.3,medium
+1263,Mahoba ,Uttar Pradesh,health,Severe growth impairment in children,42.3,high
+1264,Mahoba ,Uttar Pradesh,health,Moderate risk of child undernutrition,33.4,medium
+1265,Banda ,Uttar Pradesh,health,Severe growth impairment in children,51.0,high
+1266,Banda ,Uttar Pradesh,health,Severe child undernutrition detected,49.8,high
+1267,Chitrakoot ,Uttar Pradesh,health,Severe growth impairment in children,47.5,high
+1268,Chitrakoot ,Uttar Pradesh,health,Severe child undernutrition detected,41.8,high
+1269,Fatehpur ,Uttar Pradesh,health,Severe growth impairment in children,51.1,high
+1270,Fatehpur ,Uttar Pradesh,health,Moderate risk of child undernutrition,38.0,medium
+1271,Pratapgarh ,Uttar Pradesh,health,Moderate growth challenges observed,35.5,medium
+1272,Pratapgarh ,Uttar Pradesh,health,Moderate risk of child undernutrition,27.7,medium
+1273,Kaushambi ,Uttar Pradesh,health,Severe growth impairment in children,40.2,high
+1274,Kaushambi ,Uttar Pradesh,health,Moderate risk of child undernutrition,36.8,medium
+1275,Allahabad ,Uttar Pradesh,health,Moderate growth challenges observed,37.9,medium
+1276,Allahabad ,Uttar Pradesh,health,Moderate risk of child undernutrition,32.6,medium
+1277,Bara Banki ,Uttar Pradesh,health,Severe growth impairment in children,41.9,high
+1278,Bara Banki ,Uttar Pradesh,health,Moderate risk of child undernutrition,31.9,medium
+1279,Faizabad ,Uttar Pradesh,health,Moderate growth challenges observed,30.6,medium
+1280,Faizabad ,Uttar Pradesh,health,Moderate risk of child undernutrition,27.5,medium
+1281,Ambedkar Nagar ,Uttar Pradesh,health,Moderate growth challenges observed,31.1,medium
+1282,Ambedkar Nagar ,Uttar Pradesh,health,Moderate risk of child undernutrition,29.2,medium
+1283,Bahraich ,Uttar Pradesh,health,Severe growth impairment in children,52.1,high
+1284,Bahraich ,Uttar Pradesh,health,Moderate risk of child undernutrition,38.0,medium
+1285,Shrawasti ,Uttar Pradesh,health,Severe growth impairment in children,50.9,high
+1286,Shrawasti ,Uttar Pradesh,health,Severe child undernutrition detected,40.8,high
+1287,Balrampur ,Uttar Pradesh,health,Severe growth impairment in children,41.2,high
+1288,Balrampur ,Uttar Pradesh,health,Moderate risk of child undernutrition,37.2,medium
+1289,Gonda ,Uttar Pradesh,health,Severe growth impairment in children,45.9,high
+1290,Gonda ,Uttar Pradesh,health,Moderate risk of child undernutrition,28.0,medium
+1291,Siddharthnagar ,Uttar Pradesh,health,Moderate growth challenges observed,37.2,medium
+1292,Siddharthnagar ,Uttar Pradesh,health,Moderate risk of child undernutrition,36.3,medium
+1293,Basti ,Uttar Pradesh,health,Moderate growth challenges observed,35.9,medium
+1294,Basti ,Uttar Pradesh,health,Moderate risk of child undernutrition,39.2,medium
+1295,Sant Kabir Nagar ,Uttar Pradesh,health,Severe growth impairment in children,42.3,high
+1296,Sant Kabir Nagar ,Uttar Pradesh,health,Moderate risk of child undernutrition,34.2,medium
+1297,Mahrajganj ,Uttar Pradesh,health,Severe growth impairment in children,40.5,high
+1298,Mahrajganj ,Uttar Pradesh,health,Moderate risk of child undernutrition,37.4,medium
+1299,Gorakhpur ,Uttar Pradesh,health,Moderate growth challenges observed,29.6,medium
+1300,Gorakhpur ,Uttar Pradesh,health,Moderate risk of child undernutrition,33.7,medium
+1301,Kushinagar ,Uttar Pradesh,health,Moderate growth challenges observed,32.2,medium
+1302,Kushinagar ,Uttar Pradesh,health,Moderate risk of child undernutrition,36.6,medium
+1303,Deoria ,Uttar Pradesh,health,Moderate growth challenges observed,36.8,medium
+1304,Deoria ,Uttar Pradesh,health,Moderate risk of child undernutrition,39.4,medium
+1305,Azamgarh ,Uttar Pradesh,health,Moderate growth challenges observed,33.4,medium
+1306,Azamgarh ,Uttar Pradesh,health,Moderate risk of child undernutrition,28.0,medium
+1307,Mau ,Uttar Pradesh,health,Moderate growth challenges observed,25.4,medium
+1308,Mau ,Uttar Pradesh,health,Moderate risk of child undernutrition,30.3,medium
+1309,Ballia ,Uttar Pradesh,health,Severe growth impairment in children,43.8,high
+1310,Ballia ,Uttar Pradesh,health,Severe child undernutrition detected,42.5,high
+1311,Jaunpur ,Uttar Pradesh,health,Severe growth impairment in children,40.5,high
+1312,Jaunpur ,Uttar Pradesh,health,Moderate risk of child undernutrition,30.3,medium
+1313,Ghazipur ,Uttar Pradesh,health,Moderate growth challenges observed,39.3,medium
+1314,Ghazipur ,Uttar Pradesh,health,Moderate risk of child undernutrition,38.3,medium
+1315,Chandauli ,Uttar Pradesh,health,Moderate growth challenges observed,39.5,medium
+1316,Chandauli ,Uttar Pradesh,health,Moderate risk of child undernutrition,29.9,medium
+1317,Varanasi ,Uttar Pradesh,health,Moderate growth challenges observed,37.4,medium
+1318,Varanasi ,Uttar Pradesh,health,Moderate risk of child undernutrition,39.0,medium
+1319,Sant Ravidas Nagar (Bhadohi) ,Uttar Pradesh,health,Severe growth impairment in children,42.7,high
+1320,Sant Ravidas Nagar (Bhadohi) ,Uttar Pradesh,health,Moderate risk of child undernutrition,26.5,medium
+1321,Mirzapur ,Uttar Pradesh,health,Severe growth impairment in children,43.4,high
+1322,Mirzapur ,Uttar Pradesh,health,Moderate risk of child undernutrition,27.6,medium
+1323,Sonbhadra ,Uttar Pradesh,health,Moderate growth challenges observed,38.3,medium
+1324,Sonbhadra ,Uttar Pradesh,health,Severe child undernutrition detected,46.5,high
+1325,Etah ,Uttar Pradesh,health,Severe growth impairment in children,48.8,high
+1326,Etah ,Uttar Pradesh,health,Moderate risk of child undernutrition,30.6,medium
+1327,Kanshiram Nagar ,Uttar Pradesh,health,Severe growth impairment in children,45.1,high
+1328,Kanshiram Nagar ,Uttar Pradesh,health,Moderate risk of child undernutrition,35.5,medium
+1329,Amethi ,Uttar Pradesh,health,Moderate growth challenges observed,35.8,medium
+1330,Amethi ,Uttar Pradesh,health,Moderate risk of child undernutrition,33.1,medium
+1331,Budaun ,Uttar Pradesh,health,Severe growth impairment in children,51.8,high
+1332,Budaun ,Uttar Pradesh,health,Severe child undernutrition detected,43.0,high
+1333,Ghaziabad ,Uttar Pradesh,health,Moderate growth challenges observed,28.2,medium
+1334,Ghaziabad ,Uttar Pradesh,health,Moderate risk of child undernutrition,23.4,medium
+1335,Hapur ,Uttar Pradesh,health,Moderate growth challenges observed,30.2,medium
+1336,Hapur ,Uttar Pradesh,health,Moderate risk of child undernutrition,26.9,medium
+1337,Moradabad ,Uttar Pradesh,health,Moderate growth challenges observed,34.7,medium
+1338,Moradabad ,Uttar Pradesh,health,Moderate risk of child undernutrition,27.0,medium
+1339,Muzaffarnagar ,Uttar Pradesh,health,Moderate growth challenges observed,29.8,medium
+1340,Muzaffarnagar ,Uttar Pradesh,health,Moderate risk of child undernutrition,29.9,medium
+1341,Rae Bareli ,Uttar Pradesh,health,Severe growth impairment in children,47.0,high
+1342,Rae Bareli ,Uttar Pradesh,health,Moderate risk of child undernutrition,28.8,medium
+1343,Sambhal ,Uttar Pradesh,health,Severe growth impairment in children,51.6,high
+1344,Sambhal ,Uttar Pradesh,health,Moderate risk of child undernutrition,29.8,medium
+1345,Shamli ,Uttar Pradesh,health,Moderate growth challenges observed,28.6,medium
+1346,Shamli ,Uttar Pradesh,health,Moderate risk of child undernutrition,27.5,medium
+1347,Sultanpur ,Uttar Pradesh,health,Moderate growth challenges observed,33.4,medium
+1348,Sultanpur ,Uttar Pradesh,health,Moderate risk of child undernutrition,28.3,medium
+1349,Uttarkashi ,Uttarakhand,health,Moderate growth challenges observed,34.1,medium
+1350,Uttarkashi ,Uttarakhand,health,Moderate risk of child undernutrition,23.5,medium
+1351,Chamoli ,Uttarakhand,health,Moderate growth challenges observed,34.1,medium
+1352,Chamoli ,Uttarakhand,health,Moderate risk of child undernutrition,21.6,medium
+1353,Rudraprayag ,Uttarakhand,health,Moderate growth challenges observed,25.2,medium
+1354,Rudraprayag ,Uttarakhand,health,Mild undernutrition concerns,10.9,low
+1355,Tehri Garhwal ,Uttarakhand,health,Moderate growth challenges observed,29.3,medium
+1356,Tehri Garhwal ,Uttarakhand,health,Moderate risk of child undernutrition,20.7,medium
+1357,Dehradun ,Uttarakhand,health,Moderate growth challenges observed,20.9,medium
+1358,Dehradun ,Uttarakhand,health,Mild undernutrition concerns,19.1,low
+1359,Garhwal ,Uttarakhand,health,Moderate growth challenges observed,30.0,medium
+1360,Garhwal ,Uttarakhand,health,Mild undernutrition concerns,18.8,low
+1361,Pithoragarh ,Uttarakhand,health,Moderate growth challenges observed,25.6,medium
+1362,Pithoragarh ,Uttarakhand,health,Moderate risk of child undernutrition,20.6,medium
+1363,Bageshwar ,Uttarakhand,health,Moderate growth challenges observed,23.6,medium
+1364,Bageshwar ,Uttarakhand,health,Mild undernutrition concerns,11.9,low
+1365,Almora ,Uttarakhand,health,Moderate growth challenges observed,26.0,medium
+1366,Almora ,Uttarakhand,health,Moderate risk of child undernutrition,22.9,medium
+1367,Champawat ,Uttarakhand,health,Moderate growth challenges observed,24.9,medium
+1368,Champawat ,Uttarakhand,health,Mild undernutrition concerns,15.3,low
+1369,Nainital ,Uttarakhand,health,Moderate growth challenges observed,23.2,medium
+1370,Nainital ,Uttarakhand,health,Mild undernutrition concerns,14.8,low
+1371,Udham Singh Nagar ,Uttarakhand,health,Moderate growth challenges observed,26.8,medium
+1372,Udham Singh Nagar ,Uttarakhand,health,Moderate risk of child undernutrition,22.0,medium
+1373,Hardwar ,Uttarakhand,health,Moderate growth challenges observed,31.1,medium
+1374,Hardwar ,Uttarakhand,health,Moderate risk of child undernutrition,27.0,medium
+1375,Darjiling ,West Bengal,health,Moderate growth challenges observed,34.3,medium
+1376,Darjiling ,West Bengal,health,Moderate risk of child undernutrition,31.6,medium
+1377,Jalpaiguri ,West Bengal,health,Moderate growth challenges observed,28.9,medium
+1378,Jalpaiguri ,West Bengal,health,Moderate risk of child undernutrition,25.4,medium
+1379,Koch Bihar ,West Bengal,health,Moderate growth challenges observed,28.7,medium
+1380,Koch Bihar ,West Bengal,health,Moderate risk of child undernutrition,22.5,medium
+1381,Uttar Dinajpur ,West Bengal,health,Severe growth impairment in children,44.8,high
+1382,Uttar Dinajpur ,West Bengal,health,Moderate risk of child undernutrition,32.0,medium
+1383,Dakshin Dinajpur ,West Bengal,health,Moderate growth challenges observed,31.9,medium
+1384,Dakshin Dinajpur ,West Bengal,health,Moderate risk of child undernutrition,30.2,medium
+1385,Maldah ,West Bengal,health,Severe growth impairment in children,40.5,high
+1386,Maldah ,West Bengal,health,Moderate risk of child undernutrition,35.3,medium
+1387,Murshidabad ,West Bengal,health,Moderate growth challenges observed,39.8,medium
+1388,Murshidabad ,West Bengal,health,Moderate risk of child undernutrition,32.4,medium
+1389,Birbhum ,West Bengal,health,Moderate growth challenges observed,37.0,medium
+1390,Birbhum ,West Bengal,health,Severe child undernutrition detected,41.8,high
+1391,Nadia ,West Bengal,health,Moderate growth challenges observed,26.1,medium
+1392,Nadia ,West Bengal,health,Moderate risk of child undernutrition,25.1,medium
+1393,North Twenty Four Pargana ,West Bengal,health,Moderate growth challenges observed,32.4,medium
+1394,North Twenty Four Pargana ,West Bengal,health,Moderate risk of child undernutrition,23.6,medium
+1395,Hugli ,West Bengal,health,Moderate growth challenges observed,28.9,medium
+1396,Hugli ,West Bengal,health,Moderate risk of child undernutrition,33.4,medium
+1397,Bankura ,West Bengal,health,Moderate growth challenges observed,30.3,medium
+1398,Bankura ,West Bengal,health,Moderate risk of child undernutrition,38.8,medium
+1399,Puruliya ,West Bengal,health,Moderate growth challenges observed,36.9,medium
+1400,Puruliya ,West Bengal,health,Severe child undernutrition detected,46.3,high
+1401,Haora ,West Bengal,health,Moderate growth challenges observed,27.5,medium
+1402,Haora ,West Bengal,health,Moderate risk of child undernutrition,27.3,medium
+1403,Kolkata ,West Bengal,health,Moderate growth challenges observed,29.6,medium
+1404,Kolkata ,West Bengal,health,Moderate risk of child undernutrition,32.9,medium
+1405,South Twenty Four Pargana ,West Bengal,health,Moderate growth challenges observed,36.7,medium
+1406,South Twenty Four Pargana ,West Bengal,health,Moderate risk of child undernutrition,32.2,medium
+1407,Paschim Medinipur ,West Bengal,health,Moderate growth challenges observed,31.1,medium
+1408,Paschim Medinipur ,West Bengal,health,Moderate risk of child undernutrition,40.0,medium
+1409,Purba Medinipur ,West Bengal,health,Moderate growth challenges observed,25.8,medium
+1410,Purba Medinipur ,West Bengal,health,Moderate risk of child undernutrition,30.6,medium
+1411,Paschim Barddhaman ,West Bengal,health,Moderate growth challenges observed,39.7,medium
+1412,Paschim Barddhaman ,West Bengal,health,Severe child undernutrition detected,41.0,high
