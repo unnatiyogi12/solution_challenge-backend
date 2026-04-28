@@ -5,6 +5,8 @@ import express from "express";
 import mongoose from "mongoose";
 import cors from "cors";
 import dns from "dns";
+import path from "path";
+import { fileURLToPath } from "url";
 
 import authRoutes from "./routes/authRoutes.js";
 import taskRoutes from "./routes/taskRoutes.js";
